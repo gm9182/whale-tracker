@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:38:24.439746+00:00",
+  "generated_at": "2026-11-29T02:50:07.100649+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -22,7 +22,7 @@
             "10%超保有者": "3件の買い"
           },
           "buy_count": 5,
-          "sell_count": 1,
+          "sell_count": 0,
           "evidence": 95,
           "events": [
             {
@@ -79,17 +79,6 @@
               "price": 28.89,
               "value": 21494116,
               "label": "743,965株 @ $28.89 ($21,494,116)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-27",
-              "filing_date": "2026-10-29",
-              "actor": "BERKSHIRE HATHAWAY INC",
-              "title": "Insider",
-              "shares": 382563,
-              "price": 180.43,
-              "value": 69026033,
-              "label": "382,563株 @ $180.43 ($69,026,033)"
             }
           ]
         },
@@ -810,10 +799,10 @@
           "active": true,
           "score": 15,
           "detail": {
-            "10%超保有者": "7件の買い"
+            "10%超保有者": "6件の買い"
           },
-          "buy_count": 7,
-          "sell_count": 10,
+          "buy_count": 6,
+          "sell_count": 7,
           "evidence": 55,
           "events": [
             {
@@ -881,17 +870,6 @@
               "price": 5.45,
               "value": 3827,
               "label": "703株 @ $5.45 ($3,827)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-10-27",
-              "filing_date": "2026-10-29",
-              "actor": "BANK OF AMERICA CORP /DE/",
-              "title": "10% Owner",
-              "shares": 3070,
-              "price": 22.98,
-              "value": 70548,
-              "label": "3,070株 @ $22.98 ($70,548)"
             }
           ]
         },
@@ -1225,7 +1203,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 7,
+          "sell_count": 6,
           "evidence": 40,
           "events": [
             {
@@ -1293,17 +1271,6 @@
               "price": 325.75,
               "value": 781474,
               "label": "2,399株 @ $325.75 ($781,474)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-27",
-              "filing_date": "2026-10-29",
-              "actor": "Newstead Jennifer",
-              "title": "SVP, GC and Government Affairs",
-              "shares": 2399,
-              "price": 343.36,
-              "value": 823720,
-              "label": "2,399株 @ $343.36 ($823,720)"
             }
           ]
         },
@@ -2526,7 +2493,7 @@
             "大型売却警戒": "3件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 13,
+          "sell_count": 12,
           "evidence": 40,
           "events": [
             {
@@ -3657,7 +3624,7 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 171.55,
+      "price": 171.57,
       "prev_close": 226.6,
       "vol_ratio": 0.46,
       "signals": {
@@ -4174,11 +4141,11 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 4,
-          "evidence": 40,
+          "sell_count": 0,
           "events": []
         },
         "filing13d": {
@@ -5421,7 +5388,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 3,
+          "sell_count": 2,
           "evidence": 40,
           "events": [
             {
@@ -5445,17 +5412,6 @@
               "price": 53.57,
               "value": 1124220,
               "label": "20,986株 @ $53.57 ($1,124,220)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-29",
-              "filing_date": "2026-10-29",
-              "actor": "Guild Howard",
-              "title": "Chief Accounting Officer",
-              "shares": 10047,
-              "price": 53.65,
-              "value": 539021,
-              "label": "10,047株 @ $53.65 ($539,021)"
             }
           ]
         },
