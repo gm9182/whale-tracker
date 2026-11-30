@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:50:07.100649+00:00",
+  "generated_at": "2026-11-30T05:02:12.310068+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -1420,7 +1420,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 2,
+          "sell_count": 1,
           "evidence": 40,
           "events": []
         },
@@ -2490,10 +2490,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "3件の$1M+売却"
+            "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 12,
+          "sell_count": 11,
           "evidence": 40,
           "events": [
             {
@@ -2528,17 +2528,6 @@
               "price": 70.87,
               "value": 906345,
               "label": "12,788株 @ $70.87 ($906,345)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-28",
-              "filing_date": "2026-10-30",
-              "actor": "Robinhood Markets, Inc.",
-              "title": "Insider",
-              "shares": 124319,
-              "price": 24.77,
-              "value": 3079381,
-              "label": "124,319株 @ $24.77 ($3,079,381)"
             }
           ]
         },
@@ -3001,10 +2990,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "8件の$1M+売却"
+            "大型売却警戒": "5件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 20,
+          "sell_count": 11,
           "evidence": 40,
           "events": [
             {
@@ -3083,39 +3072,6 @@
               "price": 179.85,
               "value": 4808719,
               "label": "26,738株 @ $179.85 ($4,808,719)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-28",
-              "filing_date": "2026-10-30",
-              "actor": "Le-Quoc Alexis",
-              "title": "Chief Technology Officer",
-              "shares": 5670,
-              "price": 276.38,
-              "value": 1567075,
-              "label": "5,670株 @ $276.38 ($1,567,075)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-28",
-              "filing_date": "2026-10-30",
-              "actor": "Le-Quoc Alexis",
-              "title": "Chief Technology Officer",
-              "shares": 11430,
-              "price": 277.3,
-              "value": 3169542,
-              "label": "11,430株 @ $277.30 ($3,169,542)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-28",
-              "filing_date": "2026-10-30",
-              "actor": "Le-Quoc Alexis",
-              "title": "Chief Technology Officer",
-              "shares": 10324,
-              "price": 278.27,
-              "value": 2872855,
-              "label": "10,324株 @ $278.27 ($2,872,855)"
             }
           ]
         },
@@ -4510,7 +4466,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 2,
+          "sell_count": 1,
           "evidence": 40,
           "events": []
         },
@@ -5385,10 +5341,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "2件の$1M+売却"
+            "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 2,
+          "sell_count": 1,
           "evidence": 40,
           "events": [
             {
@@ -5401,17 +5357,6 @@
               "price": 52.9,
               "value": 1322500,
               "label": "25,000株 @ $52.90 ($1,322,500)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-10-30",
-              "filing_date": "2026-10-30",
-              "actor": "Ralston Dianne B.",
-              "title": "Chief Legal Officer &amp; Sec",
-              "shares": 20986,
-              "price": 53.57,
-              "value": 1124220,
-              "label": "20,986株 @ $53.57 ($1,124,220)"
             }
           ]
         },
