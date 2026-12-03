@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:40:49.745808+00:00",
+  "generated_at": "2026-12-03T21:24:29.266086+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -125,9 +125,9 @@
       "score": 51,
       "tier": "monitor",
       "tier_label": "👀 MONITOR",
-      "price": 172.9,
-      "prev_close": 175.4,
-      "vol_ratio": 0.76,
+      "price": 173.57,
+      "prev_close": 173.31,
+      "vol_ratio": 0.81,
       "signals": {
         "insider": {
           "active": true,
@@ -229,9 +229,9 @@
       "score": 46,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 586.16,
-      "prev_close": 613.62,
-      "vol_ratio": 0.63,
+      "price": 596.11,
+      "prev_close": 623.94,
+      "vol_ratio": 0.77,
       "signals": {
         "insider": {
           "active": true,
@@ -311,9 +311,9 @@
       "score": 45,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 370.61,
-      "prev_close": 398.63,
-      "vol_ratio": 0.47,
+      "price": 376.05,
+      "prev_close": 404.8,
+      "vol_ratio": 0.51,
       "signals": {
         "insider": {
           "active": true,
@@ -481,9 +481,9 @@
       "score": 38,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 144.77,
-      "prev_close": 187.08,
-      "vol_ratio": 0.82,
+      "price": 142.33,
+      "prev_close": 191.05,
+      "vol_ratio": 0.9,
       "signals": {
         "insider": {
           "active": true,
@@ -651,9 +651,9 @@
       "score": 30,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 60.5,
-      "prev_close": 59.97,
-      "vol_ratio": 0.69,
+      "price": 63.06,
+      "prev_close": 60.55,
+      "vol_ratio": 0.76,
       "signals": {
         "insider": {
           "active": true,
@@ -721,9 +721,9 @@
       "score": 30,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 84.2,
-      "prev_close": 88.51,
-      "vol_ratio": 0.93,
+      "price": 85.31,
+      "prev_close": 91.41,
+      "vol_ratio": 0.75,
       "signals": {
         "insider": {
           "active": true,
@@ -791,20 +791,42 @@
       "score": 22,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 48.5,
-      "prev_close": 49.57,
-      "vol_ratio": 0.97,
+      "price": 47.49,
+      "prev_close": 49.66,
+      "vol_ratio": 1.11,
       "signals": {
         "insider": {
           "active": true,
           "score": 15,
           "detail": {
-            "10%超保有者": "6件の買い"
+            "10%超保有者": "8件の買い"
           },
-          "buy_count": 6,
-          "sell_count": 7,
+          "buy_count": 8,
+          "sell_count": 8,
           "evidence": 55,
           "events": [
+            {
+              "type": "BUY",
+              "date": "2026-12-01",
+              "filing_date": "2026-12-03",
+              "actor": "BANK OF AMERICA CORP /DE/",
+              "title": "10% Owner",
+              "shares": 4091,
+              "price": 8.65,
+              "value": 35387,
+              "label": "4,091株 @ $8.65 ($35,387)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-01",
+              "filing_date": "2026-12-03",
+              "actor": "BANK OF AMERICA CORP /DE/",
+              "title": "10% Owner",
+              "shares": 500,
+              "price": 8.65,
+              "value": 4325,
+              "label": "500株 @ $8.65 ($4,325)"
+            },
             {
               "type": "BUY",
               "date": "2026-11-23",
@@ -916,9 +938,9 @@
       "score": 15,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 183.84,
-      "prev_close": 178.34,
-      "vol_ratio": 0.73,
+      "price": 181.77,
+      "prev_close": 175.4,
+      "vol_ratio": 0.66,
       "signals": {
         "insider": {
           "active": true,
@@ -1042,9 +1064,9 @@
       "score": 15,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 75.42,
-      "prev_close": 83.84,
-      "vol_ratio": 0.89,
+      "price": 73.2,
+      "prev_close": 85.68,
+      "vol_ratio": 1.56,
       "signals": {
         "insider": {
           "active": true,
@@ -1157,9 +1179,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 151.72,
-      "prev_close": 202.06,
-      "vol_ratio": 0.57,
+      "price": 150.57,
+      "prev_close": 206.69,
+      "vol_ratio": 0.69,
       "signals": {
         "insider": {
           "active": false,
@@ -1249,9 +1271,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 424.59,
-      "prev_close": 403.82,
-      "vol_ratio": 0.74,
+      "price": 424.76,
+      "prev_close": 398.5,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": false,
@@ -1307,9 +1329,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 350.95,
-      "prev_close": 338.32,
-      "vol_ratio": 0.64,
+      "price": 346.85,
+      "prev_close": 331.9,
+      "vol_ratio": 0.67,
       "signals": {
         "insider": {
           "active": false,
@@ -1454,9 +1476,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 476.54,
-      "prev_close": 507.12,
-      "vol_ratio": 0.79,
+      "price": 467.11,
+      "prev_close": 520.99,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": false,
@@ -1546,9 +1568,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 291.63,
-      "prev_close": 278.99,
-      "vol_ratio": 0.91,
+      "price": 291.71,
+      "prev_close": 280.03,
+      "vol_ratio": 0.55,
       "signals": {
         "insider": {
           "active": false,
@@ -1604,9 +1626,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 646.3,
-      "prev_close": 606.73,
-      "vol_ratio": 0.73,
+      "price": 627.51,
+      "prev_close": 621.03,
+      "vol_ratio": 0.61,
       "signals": {
         "insider": {
           "active": false,
@@ -1718,9 +1740,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 262.47,
-      "prev_close": 245.63,
-      "vol_ratio": 1.14,
+      "price": 258.78,
+      "prev_close": 250.69,
+      "vol_ratio": 0.68,
       "signals": {
         "insider": {
           "active": false,
@@ -1854,9 +1876,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 457.75,
-      "prev_close": 466.84,
-      "vol_ratio": 0.5,
+      "price": 490.43,
+      "prev_close": 483.9,
+      "vol_ratio": 0.62,
       "signals": {
         "insider": {
           "active": false,
@@ -2023,9 +2045,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 340.36,
-      "prev_close": 322.23,
-      "vol_ratio": 0.55,
+      "price": 344.08,
+      "prev_close": 332.13,
+      "vol_ratio": 0.49,
       "signals": {
         "insider": {
           "active": false,
@@ -2081,9 +2103,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 13.78,
-      "prev_close": 16.6,
-      "vol_ratio": 0.81,
+      "price": 13.48,
+      "prev_close": 16.77,
+      "vol_ratio": 0.94,
       "signals": {
         "insider": {
           "active": false,
@@ -2139,9 +2161,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 97.18,
-      "prev_close": 90.97,
-      "vol_ratio": 0.62,
+      "price": 97.54,
+      "prev_close": 96.15,
+      "vol_ratio": 0.49,
       "signals": {
         "insider": {
           "active": false,
@@ -2231,9 +2253,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 6.39,
-      "prev_close": 6.43,
-      "vol_ratio": 0.94,
+      "price": 5.82,
+      "prev_close": 7.16,
+      "vol_ratio": 1.19,
       "signals": {
         "insider": {
           "active": false,
@@ -2289,9 +2311,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 20.71,
-      "prev_close": 11.84,
-      "vol_ratio": 0.53,
+      "price": 20.41,
+      "prev_close": 14.02,
+      "vol_ratio": 0.78,
       "signals": {
         "insider": {
           "active": false,
@@ -2359,9 +2381,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 108.1,
-      "prev_close": 137.83,
-      "vol_ratio": 0.71,
+      "price": 97.38,
+      "prev_close": 145.45,
+      "vol_ratio": 2.59,
       "signals": {
         "insider": {
           "active": false,
@@ -2417,9 +2439,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 72.65,
-      "prev_close": 72.0,
-      "vol_ratio": 1.03,
+      "price": 71.05,
+      "prev_close": 71.28,
+      "vol_ratio": 0.54,
       "signals": {
         "insider": {
           "active": false,
@@ -2586,9 +2608,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 298.75,
-      "prev_close": 290.68,
-      "vol_ratio": 2.14,
+      "price": 283.61,
+      "prev_close": 295.04,
+      "vol_ratio": 2.96,
       "signals": {
         "insider": {
           "active": false,
@@ -2755,9 +2777,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 239.25,
-      "prev_close": 241.81,
-      "vol_ratio": 0.92,
+      "price": 271.62,
+      "prev_close": 244.68,
+      "vol_ratio": 1.73,
       "signals": {
         "insider": {
           "active": false,
@@ -2869,9 +2891,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 329.98,
-      "prev_close": 265.17,
-      "vol_ratio": 0.62,
+      "price": 373.79,
+      "prev_close": 273.62,
+      "vol_ratio": 2.14,
       "signals": {
         "insider": {
           "active": false,
@@ -3038,9 +3060,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 188.0,
-      "prev_close": 216.1,
-      "vol_ratio": 1.36,
+      "price": 190.53,
+      "prev_close": 220.52,
+      "vol_ratio": 1.39,
       "signals": {
         "insider": {
           "active": false,
@@ -3174,9 +3196,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 270.88,
-      "prev_close": 330.43,
-      "vol_ratio": 5.07,
+      "price": 260.02,
+      "prev_close": 335.37,
+      "vol_ratio": 2.9,
       "signals": {
         "insider": {
           "active": false,
@@ -3277,9 +3299,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 142.56,
-      "prev_close": 156.22,
-      "vol_ratio": 0.68,
+      "price": 140.92,
+      "prev_close": 142.57,
+      "vol_ratio": 0.78,
       "signals": {
         "insider": {
           "active": false,
@@ -3335,9 +3357,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 184.32,
-      "prev_close": 171.11,
-      "vol_ratio": 1.32,
+      "price": 182.18,
+      "prev_close": 166.96,
+      "vol_ratio": 0.54,
       "signals": {
         "insider": {
           "active": false,
@@ -3438,9 +3460,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 66.13,
-      "prev_close": 66.71,
-      "vol_ratio": 1.11,
+      "price": 65.34,
+      "prev_close": 66.6,
+      "vol_ratio": 0.98,
       "signals": {
         "insider": {
           "active": false,
@@ -3508,9 +3530,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 17.42,
-      "prev_close": 16.62,
-      "vol_ratio": 0.87,
+      "price": 17.02,
+      "prev_close": 16.67,
+      "vol_ratio": 0.67,
       "signals": {
         "insider": {
           "active": false,
@@ -3566,9 +3588,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 25.58,
-      "prev_close": 30.44,
-      "vol_ratio": 0.57,
+      "price": 25.93,
+      "prev_close": 31.39,
+      "vol_ratio": 0.78,
       "signals": {
         "insider": {
           "active": false,
@@ -3636,9 +3658,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 173.82,
-      "prev_close": 196.79,
-      "vol_ratio": 0.68,
+      "price": 179.63,
+      "prev_close": 202.49,
+      "vol_ratio": 1.26,
       "signals": {
         "insider": {
           "active": false,
@@ -3717,9 +3739,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 719.51,
-      "prev_close": 833.59,
-      "vol_ratio": 0.86,
+      "price": 761.1,
+      "prev_close": 855.1,
+      "vol_ratio": 0.88,
       "signals": {
         "insider": {
           "active": false,
@@ -3775,9 +3797,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 166.6,
-      "prev_close": 162.08,
-      "vol_ratio": 0.61,
+      "price": 169.03,
+      "prev_close": 164.43,
+      "vol_ratio": 0.57,
       "signals": {
         "insider": {
           "active": false,
@@ -3845,9 +3867,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 1311.45,
-      "prev_close": 1526.14,
-      "vol_ratio": 0.69,
+      "price": 1368.22,
+      "prev_close": 1552.14,
+      "vol_ratio": 0.92,
       "signals": {
         "insider": {
           "active": false,
@@ -3903,9 +3925,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 60.2,
-      "prev_close": 62.34,
-      "vol_ratio": 0.87,
+      "price": 59.78,
+      "prev_close": 63.42,
+      "vol_ratio": 0.86,
       "signals": {
         "insider": {
           "active": false,
@@ -3995,9 +4017,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 131.35,
-      "prev_close": 113.11,
-      "vol_ratio": 0.99,
+      "price": 129.95,
+      "prev_close": 114.18,
+      "vol_ratio": 0.84,
       "signals": {
         "insider": {
           "active": false,
@@ -4087,9 +4109,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 325.1,
-      "prev_close": 340.58,
-      "vol_ratio": 0.76,
+      "price": 320.91,
+      "prev_close": 337.98,
+      "vol_ratio": 0.8,
       "signals": {
         "insider": {
           "active": false,
@@ -4145,9 +4167,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 846.95,
-      "prev_close": 898.72,
-      "vol_ratio": 0.89,
+      "price": 842.57,
+      "prev_close": 896.09,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": false,
@@ -4203,9 +4225,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 174.79,
-      "prev_close": 185.73,
-      "vol_ratio": 0.8,
+      "price": 173.73,
+      "prev_close": 186.09,
+      "vol_ratio": 0.64,
       "signals": {
         "insider": {
           "active": false,
@@ -4261,9 +4283,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 433.11,
-      "prev_close": 425.51,
-      "vol_ratio": 0.78,
+      "price": 430.33,
+      "prev_close": 420.42,
+      "vol_ratio": 0.75,
       "signals": {
         "insider": {
           "active": false,
@@ -4430,9 +4452,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 672.19,
-      "prev_close": 658.1,
-      "vol_ratio": 0.9,
+      "price": 666.83,
+      "prev_close": 647.18,
+      "vol_ratio": 0.79,
       "signals": {
         "insider": {
           "active": false,
@@ -4511,9 +4533,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 58.99,
-      "prev_close": 58.78,
-      "vol_ratio": 1.43,
+      "price": 58.03,
+      "prev_close": 58.21,
+      "vol_ratio": 0.89,
       "signals": {
         "insider": {
           "active": false,
@@ -4627,9 +4649,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 645.51,
-      "prev_close": 667.6,
-      "vol_ratio": 0.81,
+      "price": 665.79,
+      "prev_close": 665.83,
+      "vol_ratio": 0.73,
       "signals": {
         "insider": {
           "active": false,
@@ -4685,9 +4707,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 236.28,
-      "prev_close": 223.77,
-      "vol_ratio": 0.82,
+      "price": 237.32,
+      "prev_close": 224.05,
+      "vol_ratio": 1.01,
       "signals": {
         "insider": {
           "active": false,
@@ -4743,9 +4765,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 338.16,
-      "prev_close": 315.78,
-      "vol_ratio": 0.72,
+      "price": 339.54,
+      "prev_close": 320.67,
+      "vol_ratio": 1.09,
       "signals": {
         "insider": {
           "active": false,
@@ -4846,9 +4868,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 11.47,
-      "prev_close": 12.6,
-      "vol_ratio": 1.82,
+      "price": 11.32,
+      "prev_close": 12.31,
+      "vol_ratio": 1.27,
       "signals": {
         "insider": {
           "active": false,
@@ -4904,9 +4926,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 81.86,
-      "prev_close": 89.94,
-      "vol_ratio": 1.15,
+      "price": 81.58,
+      "prev_close": 88.34,
+      "vol_ratio": 0.78,
       "signals": {
         "insider": {
           "active": false,
@@ -5007,9 +5029,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 12.28,
-      "prev_close": 13.19,
-      "vol_ratio": 0.71,
+      "price": 12.21,
+      "prev_close": 13.29,
+      "vol_ratio": 0.81,
       "signals": {
         "insider": {
           "active": false,
@@ -5065,9 +5087,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 2.79,
-      "prev_close": 3.0,
-      "vol_ratio": 0.65,
+      "price": 2.82,
+      "prev_close": 3.02,
+      "vol_ratio": 0.55,
       "signals": {
         "insider": {
           "active": false,
@@ -5076,7 +5098,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 1,
+          "sell_count": 2,
           "evidence": 40,
           "events": []
         },
@@ -5123,9 +5145,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 163.06,
-      "prev_close": 179.67,
-      "vol_ratio": 0.72,
+      "price": 161.37,
+      "prev_close": 177.46,
+      "vol_ratio": 0.53,
       "signals": {
         "insider": {
           "active": false,
@@ -5181,9 +5203,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 215.67,
-      "prev_close": 227.77,
-      "vol_ratio": 0.87,
+      "price": 212.33,
+      "prev_close": 225.27,
+      "vol_ratio": 0.55,
       "signals": {
         "insider": {
           "active": false,
@@ -5295,9 +5317,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 56.08,
-      "prev_close": 60.72,
-      "vol_ratio": 0.6,
+      "price": 55.0,
+      "prev_close": 60.43,
+      "vol_ratio": 0.51,
       "signals": {
         "insider": {
           "active": false,
@@ -5353,9 +5375,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 44.76,
-      "prev_close": 48.63,
-      "vol_ratio": 0.67,
+      "price": 43.42,
+      "prev_close": 47.62,
+      "vol_ratio": 0.82,
       "signals": {
         "insider": {
           "active": false,
@@ -5411,9 +5433,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 49.91,
-      "prev_close": 52.31,
-      "vol_ratio": 1.21,
+      "price": 49.15,
+      "prev_close": 52.13,
+      "vol_ratio": 0.86,
       "signals": {
         "insider": {
           "active": false,
@@ -5539,9 +5561,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 267.53,
-      "prev_close": 270.56,
-      "vol_ratio": 0.94,
+      "price": 264.38,
+      "prev_close": 266.17,
+      "vol_ratio": 0.68,
       "signals": {
         "insider": {
           "active": false,
@@ -5609,9 +5631,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 28.61,
-      "prev_close": 30.67,
-      "vol_ratio": 0.66,
+      "price": 28.32,
+      "prev_close": 30.0,
+      "vol_ratio": 0.59,
       "signals": {
         "insider": {
           "active": false,
@@ -5667,9 +5689,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 142.72,
-      "prev_close": 148.36,
-      "vol_ratio": 0.95,
+      "price": 142.75,
+      "prev_close": 144.67,
+      "vol_ratio": 0.63,
       "signals": {
         "insider": {
           "active": false,
@@ -5737,9 +5759,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 1410.55,
-      "prev_close": 1410.99,
-      "vol_ratio": 1.06,
+      "price": 1390.95,
+      "prev_close": 1409.38,
+      "vol_ratio": 0.75,
       "signals": {
         "insider": {
           "active": false,
@@ -5807,9 +5829,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 359.25,
-      "prev_close": 400.44,
-      "vol_ratio": 1.03,
+      "price": 362.97,
+      "prev_close": 404.44,
+      "vol_ratio": 0.77,
       "signals": {
         "insider": {
           "active": false,
@@ -5923,9 +5945,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 286.2,
-      "prev_close": 288.84,
-      "vol_ratio": 0.77,
+      "price": 285.6,
+      "prev_close": 286.0,
+      "vol_ratio": 0.64,
       "signals": {
         "insider": {
           "active": false,
@@ -5993,9 +6015,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 126.64,
-      "prev_close": 127.69,
-      "vol_ratio": 1.25,
+      "price": 126.04,
+      "prev_close": 124.86,
+      "vol_ratio": 0.57,
       "signals": {
         "insider": {
           "active": false,
@@ -6118,9 +6140,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 176.26,
-      "prev_close": 158.38,
-      "vol_ratio": 1.21,
+      "price": 175.95,
+      "prev_close": 154.4,
+      "vol_ratio": 0.6,
       "signals": {
         "insider": {
           "active": false,
@@ -6210,9 +6232,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 1090.29,
-      "prev_close": 1040.55,
-      "vol_ratio": 0.87,
+      "price": 1095.26,
+      "prev_close": 1019.26,
+      "vol_ratio": 0.73,
       "signals": {
         "insider": {
           "active": false,
@@ -6291,9 +6313,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 356.33,
-      "prev_close": 341.15,
-      "vol_ratio": 0.67,
+      "price": 354.87,
+      "prev_close": 333.66,
+      "vol_ratio": 0.52,
       "signals": {
         "insider": {
           "active": false,
@@ -6383,9 +6405,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 236.47,
-      "prev_close": 218.15,
-      "vol_ratio": 0.66,
+      "price": 238.08,
+      "prev_close": 213.38,
+      "vol_ratio": 0.59,
       "signals": {
         "insider": {
           "active": false,
@@ -6441,9 +6463,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 35.46,
-      "prev_close": 39.12,
-      "vol_ratio": 0.62,
+      "price": 36.07,
+      "prev_close": 38.48,
+      "vol_ratio": 0.8,
       "signals": {
         "insider": {
           "active": false,
@@ -6499,9 +6521,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 103.91,
-      "prev_close": 107.83,
-      "vol_ratio": 1.02,
+      "price": 103.14,
+      "prev_close": 106.95,
+      "vol_ratio": 0.78,
       "signals": {
         "insider": {
           "active": false,
@@ -6557,9 +6579,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 110.01,
-      "prev_close": 104.4,
-      "vol_ratio": 1.02,
+      "price": 109.4,
+      "prev_close": 104.77,
+      "vol_ratio": 0.67,
       "signals": {
         "insider": {
           "active": false,
@@ -6615,9 +6637,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 278.6,
-      "prev_close": 265.64,
-      "vol_ratio": 0.9,
+      "price": 281.0,
+      "prev_close": 263.04,
+      "vol_ratio": 0.76,
       "signals": {
         "insider": {
           "active": false,
