@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:28:29.394512+09:00",
+  "generated_at": "2026-12-04T16:08:26.653244+09:00",
   "market": "JP",
   "total": 59,
   "tickers": [
@@ -28,7 +28,7 @@
           "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "5件 (直近62h以内)"
+            "開示件数": "5件 (直近72h以内)"
           },
           "evidence": 95,
           "events": [
@@ -145,7 +145,7 @@
           "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "5件 (直近62h以内)"
+            "開示件数": "5件 (直近72h以内)"
           },
           "evidence": 95,
           "events": [
@@ -245,7 +245,7 @@
       "tier": "watch",
       "tier_label": "⭐ WATCH",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 8316.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -262,7 +262,7 @@
           "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "5件 (直近61h以内)"
+            "開示件数": "5件 (直近71h以内)"
           },
           "evidence": 95,
           "events": [
@@ -362,7 +362,7 @@
       "tier": "watch",
       "tier_label": "⭐ WATCH",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 8411.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -379,7 +379,7 @@
           "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "5件 (直近62h以内)"
+            "開示件数": "5件 (直近72h以内)"
           },
           "evidence": 95,
           "events": [
@@ -472,10 +472,229 @@
       "score_change": 0
     },
     {
+      "symbol": "4751",
+      "name": "サイバーエージェント",
+      "market": "JP",
+      "score": 48,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 4751.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 30,
+          "detail": {
+            "強気開示": "自社株買い",
+            "開示件数": "1件 (直近1h以内)"
+          },
+          "evidence": 80,
+          "events": [
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "サイバーエージェント",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592084.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": 48
+    },
+    {
+      "symbol": "6273",
+      "name": "SMC",
+      "market": "JP",
+      "score": 48,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 6273.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 30,
+          "detail": {
+            "強気開示": "自社株買い",
+            "開示件数": "1件 (直近6h以内)"
+          },
+          "evidence": 80,
+          "events": [
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 10:30:00",
+              "actor": "ＳＭＣ",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591723.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": 48
+    },
+    {
+      "symbol": "5401",
+      "name": "日本製鉄",
+      "market": "JP",
+      "score": 45,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 28,
+          "detail": {
+            "強気開示": "TOB・公開買付",
+            "開示件数": "1件 (直近1h以内)"
+          },
+          "evidence": 78,
+          "events": [
+            {
+              "type": "TOB",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "日本製鉄",
+              "title": "TOB・公開買付",
+              "label": "（開示事項の経過）当社子会社による自己株式の公開買付け及び当社による応募に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591746.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": 45
+    },
+    {
       "symbol": "7203",
       "name": "トヨタ自動車",
       "market": "JP",
-      "score": 48,
+      "score": 35,
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
@@ -493,12 +712,12 @@
         },
         "tdnet": {
           "active": true,
-          "score": 30,
+          "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近15h以内)"
+            "開示件数": "1件 (直近25h以内)"
           },
-          "evidence": 80,
+          "evidence": 72,
           "events": [
             {
               "type": "BUYBACK",
@@ -542,269 +761,7 @@
           "events": []
         }
       },
-      "score_change": 0
-    },
-    {
-      "symbol": "7011",
-      "name": "三菱重工業",
-      "market": "JP",
-      "score": 48,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 7011.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": true,
-          "score": 30,
-          "detail": {
-            "強気開示": "自社株買い",
-            "開示件数": "1件 (直近15h以内)"
-          },
-          "evidence": 80,
-          "events": [
-            {
-              "type": "BUYBACK",
-              "date": "2026-12-03",
-              "filing_date": "2026-12-03 15:30:00",
-              "actor": "三菱重",
-              "title": "自社株買い",
-              "label": "自己株式の取得状況に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590741.pdf",
-              "is_bullish": true,
-              "is_bearish": false
-            }
-          ],
-          "direction": "bullish"
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
-      "symbol": "4424",
-      "name": "Amazia",
-      "market": "JP",
-      "score": 48,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 4424.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": true,
-          "score": 30,
-          "detail": {
-            "開示件数": "5件 (直近63h以内)"
-          },
-          "evidence": 80,
-          "events": [
-            {
-              "type": "SPECIAL_PL",
-              "date": "2026-12-01",
-              "filing_date": "2026-12-01 15:30:00",
-              "actor": "Ｇ－Ａｍａｚｉａ",
-              "title": "特別損益",
-              "label": "特別利益の計上に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            },
-            {
-              "type": "SPECIAL_PL",
-              "date": "2026-12-01",
-              "filing_date": "2026-12-01 15:30:00",
-              "actor": "Ｇ－Ａｍａｚｉａ",
-              "title": "特別損益",
-              "label": "特別利益の計上に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            },
-            {
-              "type": "SPECIAL_PL",
-              "date": "2026-12-01",
-              "filing_date": "2026-12-01 15:30:00",
-              "actor": "Ｇ－Ａｍａｚｉａ",
-              "title": "特別損益",
-              "label": "特別利益の計上に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            },
-            {
-              "type": "SPECIAL_PL",
-              "date": "2026-12-01",
-              "filing_date": "2026-12-01 15:30:00",
-              "actor": "Ｇ－Ａｍａｚｉａ",
-              "title": "特別損益",
-              "label": "特別利益の計上に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            },
-            {
-              "type": "SPECIAL_PL",
-              "date": "2026-12-01",
-              "filing_date": "2026-12-01 15:30:00",
-              "actor": "Ｇ－Ａｍａｚｉａ",
-              "title": "特別損益",
-              "label": "特別利益の計上に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            }
-          ],
-          "direction": "bullish"
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
-      "symbol": "8001",
-      "name": "伊藤忠商事",
-      "market": "JP",
-      "score": 45,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 8001.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": true,
-          "score": 28,
-          "detail": {
-            "強気開示": "TOB・公開買付",
-            "開示件数": "1件 (直近15h以内)"
-          },
-          "evidence": 78,
-          "events": [
-            {
-              "type": "TOB",
-              "date": "2026-12-03",
-              "filing_date": "2026-12-03 15:30:00",
-              "actor": "伊藤忠",
-              "title": "TOB・公開買付",
-              "label": "株式会社電通総研（証券コード：4812）に対する公開買付けの結果に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591203.pdf",
-              "is_bullish": true,
-              "is_bearish": false
-            }
-          ],
-          "direction": "bullish"
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
+      "score_change": -13
     },
     {
       "symbol": "4063",
@@ -814,7 +771,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 4063.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -831,7 +788,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近44h以内)"
+            "開示件数": "1件 (直近54h以内)"
           },
           "evidence": 72,
           "events": [
@@ -887,7 +844,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 6098.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -904,7 +861,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近43h以内)"
+            "開示件数": "1件 (直近53h以内)"
           },
           "evidence": 72,
           "events": [
@@ -953,6 +910,79 @@
       "score_change": 0
     },
     {
+      "symbol": "7011",
+      "name": "三菱重工業",
+      "market": "JP",
+      "score": 35,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 7011.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 22,
+          "detail": {
+            "強気開示": "自社株買い",
+            "開示件数": "1件 (直近25h以内)"
+          },
+          "evidence": 72,
+          "events": [
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-03",
+              "filing_date": "2026-12-03 15:30:00",
+              "actor": "三菱重",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590741.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": -13
+    },
+    {
       "symbol": "3092",
       "name": "ZOZO",
       "market": "JP",
@@ -977,7 +1007,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近39h以内)"
+            "開示件数": "1件 (直近49h以内)"
           },
           "evidence": 72,
           "events": [
@@ -1050,7 +1080,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近39h以内)"
+            "開示件数": "1件 (直近49h以内)"
           },
           "evidence": 72,
           "events": [
@@ -1097,6 +1127,195 @@
         }
       },
       "score_change": 0
+    },
+    {
+      "symbol": "8001",
+      "name": "伊藤忠商事",
+      "market": "JP",
+      "score": 34,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 8001.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 21,
+          "detail": {
+            "強気開示": "TOB・公開買付",
+            "開示件数": "1件 (直近25h以内)"
+          },
+          "evidence": 71,
+          "events": [
+            {
+              "type": "TOB",
+              "date": "2026-12-03",
+              "filing_date": "2026-12-03 15:30:00",
+              "actor": "伊藤忠",
+              "title": "TOB・公開買付",
+              "label": "株式会社電通総研（証券コード：4812）に対する公開買付けの結果に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591203.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": -11
+    },
+    {
+      "symbol": "4424",
+      "name": "Amazia",
+      "market": "JP",
+      "score": 32,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 20,
+          "detail": {
+            "開示件数": "5件 (直近72h以内)"
+          },
+          "evidence": 70,
+          "events": [
+            {
+              "type": "SPECIAL_PL",
+              "date": "2026-12-01",
+              "filing_date": "2026-12-01 15:30:00",
+              "actor": "Ｇ－Ａｍａｚｉａ",
+              "title": "特別損益",
+              "label": "特別利益の計上に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
+              "is_bullish": false,
+              "is_bearish": false
+            },
+            {
+              "type": "SPECIAL_PL",
+              "date": "2026-12-01",
+              "filing_date": "2026-12-01 15:30:00",
+              "actor": "Ｇ－Ａｍａｚｉａ",
+              "title": "特別損益",
+              "label": "特別利益の計上に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
+              "is_bullish": false,
+              "is_bearish": false
+            },
+            {
+              "type": "SPECIAL_PL",
+              "date": "2026-12-01",
+              "filing_date": "2026-12-01 15:30:00",
+              "actor": "Ｇ－Ａｍａｚｉａ",
+              "title": "特別損益",
+              "label": "特別利益の計上に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
+              "is_bullish": false,
+              "is_bearish": false
+            },
+            {
+              "type": "SPECIAL_PL",
+              "date": "2026-12-01",
+              "filing_date": "2026-12-01 15:30:00",
+              "actor": "Ｇ－Ａｍａｚｉａ",
+              "title": "特別損益",
+              "label": "特別利益の計上に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
+              "is_bullish": false,
+              "is_bearish": false
+            },
+            {
+              "type": "SPECIAL_PL",
+              "date": "2026-12-01",
+              "filing_date": "2026-12-01 15:30:00",
+              "actor": "Ｇ－Ａｍａｚｉａ",
+              "title": "特別損益",
+              "label": "特別利益の計上に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201589481.pdf",
+              "is_bullish": false,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": -16
     },
     {
       "symbol": "9432",
@@ -1342,7 +1561,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 7974.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -1401,7 +1620,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 9433.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -1460,7 +1679,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 4502.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -2987,124 +3206,6 @@
       "score_change": 0
     },
     {
-      "symbol": "4751",
-      "name": "サイバーエージェント",
-      "market": "JP",
-      "score": 0,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 4751.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "適時開示なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
-      "symbol": "6273",
-      "name": "SMC",
-      "market": "JP",
-      "score": 0,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 6273.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "適時開示なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
       "symbol": "6963",
       "name": "ローム",
       "market": "JP",
@@ -3525,7 +3626,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 4475.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3584,66 +3685,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 9519.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "適時開示なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
-      "symbol": "5401",
-      "name": "日本製鉄",
-      "market": "JP",
-      "score": 0,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 5401.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3702,7 +3744,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 5713.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3761,7 +3803,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 5020.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3820,7 +3862,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 1605.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
