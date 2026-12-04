@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:08:26.653244+09:00",
+  "generated_at": "2026-12-04T20:03:18.254063+09:00",
   "market": "JP",
   "total": 59,
   "tickers": [
@@ -262,7 +262,7 @@
           "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "5件 (直近71h以内)"
+            "開示件数": "5件 (直近72h以内)"
           },
           "evidence": 95,
           "events": [
@@ -475,9 +475,9 @@
       "symbol": "4751",
       "name": "サイバーエージェント",
       "market": "JP",
-      "score": 48,
-      "tier": "low",
-      "tier_label": "LOW",
+      "score": 72,
+      "tier": "watch",
+      "tier_label": "⭐ WATCH",
       "price": 0,
       "prev_close": 4751.0,
       "change_pct": 0,
@@ -493,13 +493,57 @@
         },
         "tdnet": {
           "active": true,
-          "score": 30,
+          "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近1h以内)"
+            "開示件数": "5件 (直近5h以内)"
           },
-          "evidence": 80,
+          "evidence": 95,
           "events": [
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "サイバーエージェント",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592084.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "サイバーエージェント",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592084.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "サイバーエージェント",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592084.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "サイバーエージェント",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204592084.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
             {
               "type": "BUYBACK",
               "date": "2026-12-04",
@@ -542,15 +586,15 @@
           "events": []
         }
       },
-      "score_change": 48
+      "score_change": 24
     },
     {
       "symbol": "6273",
       "name": "SMC",
       "market": "JP",
-      "score": 48,
-      "tier": "low",
-      "tier_label": "LOW",
+      "score": 72,
+      "tier": "watch",
+      "tier_label": "⭐ WATCH",
       "price": 0,
       "prev_close": 6273.0,
       "change_pct": 0,
@@ -566,13 +610,57 @@
         },
         "tdnet": {
           "active": true,
-          "score": 30,
+          "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近6h以内)"
+            "開示件数": "5件 (直近10h以内)"
           },
-          "evidence": 80,
+          "evidence": 95,
           "events": [
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 10:30:00",
+              "actor": "ＳＭＣ",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591723.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 10:30:00",
+              "actor": "ＳＭＣ",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591723.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 10:30:00",
+              "actor": "ＳＭＣ",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591723.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 10:30:00",
+              "actor": "ＳＭＣ",
+              "title": "自社株買い",
+              "label": "自己株式の取得状況に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591723.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
             {
               "type": "BUYBACK",
               "date": "2026-12-04",
@@ -615,15 +703,15 @@
           "events": []
         }
       },
-      "score_change": 48
+      "score_change": 24
     },
     {
       "symbol": "5401",
       "name": "日本製鉄",
       "market": "JP",
-      "score": 45,
-      "tier": "low",
-      "tier_label": "LOW",
+      "score": 72,
+      "tier": "watch",
+      "tier_label": "⭐ WATCH",
       "price": 0,
       "prev_close": 0,
       "change_pct": 0,
@@ -639,13 +727,57 @@
         },
         "tdnet": {
           "active": true,
-          "score": 28,
+          "score": 45,
           "detail": {
             "強気開示": "TOB・公開買付",
-            "開示件数": "1件 (直近1h以内)"
+            "開示件数": "5件 (直近5h以内)"
           },
-          "evidence": 78,
+          "evidence": 95,
           "events": [
+            {
+              "type": "TOB",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "日本製鉄",
+              "title": "TOB・公開買付",
+              "label": "（開示事項の経過）当社子会社による自己株式の公開買付け及び当社による応募に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591746.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "TOB",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "日本製鉄",
+              "title": "TOB・公開買付",
+              "label": "（開示事項の経過）当社子会社による自己株式の公開買付け及び当社による応募に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591746.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "TOB",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "日本製鉄",
+              "title": "TOB・公開買付",
+              "label": "（開示事項の経過）当社子会社による自己株式の公開買付け及び当社による応募に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591746.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
+            {
+              "type": "TOB",
+              "date": "2026-12-04",
+              "filing_date": "2026-12-04 15:30:00",
+              "actor": "日本製鉄",
+              "title": "TOB・公開買付",
+              "label": "（開示事項の経過）当社子会社による自己株式の公開買付け及び当社による応募に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591746.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            },
             {
               "type": "TOB",
               "date": "2026-12-04",
@@ -688,7 +820,7 @@
           "events": []
         }
       },
-      "score_change": 45
+      "score_change": 27
     },
     {
       "symbol": "7203",
@@ -715,7 +847,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近25h以内)"
+            "開示件数": "1件 (直近29h以内)"
           },
           "evidence": 72,
           "events": [
@@ -761,7 +893,7 @@
           "events": []
         }
       },
-      "score_change": -13
+      "score_change": 0
     },
     {
       "symbol": "4063",
@@ -788,7 +920,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近54h以内)"
+            "開示件数": "1件 (直近58h以内)"
           },
           "evidence": 72,
           "events": [
@@ -861,7 +993,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近53h以内)"
+            "開示件数": "1件 (直近57h以内)"
           },
           "evidence": 72,
           "events": [
@@ -934,7 +1066,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近25h以内)"
+            "開示件数": "1件 (直近29h以内)"
           },
           "evidence": 72,
           "events": [
@@ -980,7 +1112,7 @@
           "events": []
         }
       },
-      "score_change": -13
+      "score_change": 0
     },
     {
       "symbol": "3092",
@@ -1007,7 +1139,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近49h以内)"
+            "開示件数": "1件 (直近53h以内)"
           },
           "evidence": 72,
           "events": [
@@ -1080,7 +1212,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近49h以内)"
+            "開示件数": "1件 (直近53h以内)"
           },
           "evidence": 72,
           "events": [
@@ -1153,7 +1285,7 @@
           "score": 21,
           "detail": {
             "強気開示": "TOB・公開買付",
-            "開示件数": "1件 (直近25h以内)"
+            "開示件数": "1件 (直近29h以内)"
           },
           "evidence": 71,
           "events": [
@@ -1199,7 +1331,7 @@
           "events": []
         }
       },
-      "score_change": -11
+      "score_change": 0
     },
     {
       "symbol": "4424",
@@ -1315,7 +1447,7 @@
           "events": []
         }
       },
-      "score_change": -16
+      "score_change": 0
     },
     {
       "symbol": "9432",
@@ -3626,7 +3758,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 4475.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
