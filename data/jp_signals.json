@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:49:52.229148+09:00",
+  "generated_at": "2026-12-05T12:24:16.933294+09:00",
   "market": "JP",
   "total": 59,
   "tickers": [
@@ -496,7 +496,7 @@
           "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "5件 (直近9h以内)"
+            "開示件数": "5件 (直近21h以内)"
           },
           "evidence": 95,
           "events": [
@@ -613,7 +613,7 @@
           "score": 45,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "5件 (直近14h以内)"
+            "開示件数": "5件 (直近26h以内)"
           },
           "evidence": 95,
           "events": [
@@ -730,7 +730,7 @@
           "score": 45,
           "detail": {
             "強気開示": "TOB・公開買付",
-            "開示件数": "5件 (直近9h以内)"
+            "開示件数": "5件 (直近21h以内)"
           },
           "evidence": 95,
           "events": [
@@ -847,7 +847,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近33h以内)"
+            "開示件数": "1件 (直近45h以内)"
           },
           "evidence": 72,
           "events": [
@@ -859,152 +859,6 @@
               "title": "自社株買い",
               "label": "自己株式の取得状況に関するお知らせ",
               "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591126.pdf",
-              "is_bullish": true,
-              "is_bearish": false
-            }
-          ],
-          "direction": "bullish"
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
-      "symbol": "4063",
-      "name": "信越化学工業",
-      "market": "JP",
-      "score": 35,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 4063.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": true,
-          "score": 22,
-          "detail": {
-            "強気開示": "自社株買い",
-            "開示件数": "1件 (直近62h以内)"
-          },
-          "evidence": 72,
-          "events": [
-            {
-              "type": "BUYBACK",
-              "date": "2026-12-02",
-              "filing_date": "2026-12-02 10:30:00",
-              "actor": "信越化",
-              "title": "自社株買い",
-              "label": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590291.pdf",
-              "is_bullish": true,
-              "is_bearish": false
-            }
-          ],
-          "direction": "bullish"
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
-      "symbol": "6098",
-      "name": "リクルートホールディングス",
-      "market": "JP",
-      "score": 35,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 6098.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": true,
-          "score": 22,
-          "detail": {
-            "強気開示": "自社株買い",
-            "開示件数": "1件 (直近62h以内)"
-          },
-          "evidence": 72,
-          "events": [
-            {
-              "type": "BUYBACK",
-              "date": "2026-12-02",
-              "filing_date": "2026-12-02 11:00:00",
-              "actor": "リクルートＨＤ",
-              "title": "自社株買い",
-              "label": "自己株式立会外買付取引(ToSTNeT-3)による自己株式の取得結果について",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590376.pdf",
               "is_bullish": true,
               "is_bearish": false
             }
@@ -1066,7 +920,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近33h以内)"
+            "開示件数": "1件 (直近45h以内)"
           },
           "evidence": 72,
           "events": [
@@ -1139,7 +993,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近57h以内)"
+            "開示件数": "1件 (直近69h以内)"
           },
           "evidence": 72,
           "events": [
@@ -1212,7 +1066,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近57h以内)"
+            "開示件数": "1件 (直近69h以内)"
           },
           "evidence": 72,
           "events": [
@@ -1285,7 +1139,7 @@
           "score": 21,
           "detail": {
             "強気開示": "TOB・公開買付",
-            "開示件数": "1件 (直近33h以内)"
+            "開示件数": "1件 (直近45h以内)"
           },
           "evidence": 71,
           "events": [
@@ -1448,6 +1302,152 @@
         }
       },
       "score_change": 0
+    },
+    {
+      "symbol": "4063",
+      "name": "信越化学工業",
+      "market": "JP",
+      "score": 24,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 4063.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 15,
+          "detail": {
+            "強気開示": "自社株買い",
+            "開示件数": "1件 (直近72h以内)"
+          },
+          "evidence": 65,
+          "events": [
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-02",
+              "filing_date": "2026-12-02 10:30:00",
+              "actor": "信越化",
+              "title": "自社株買い",
+              "label": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590291.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": -11
+    },
+    {
+      "symbol": "6098",
+      "name": "リクルートホールディングス",
+      "market": "JP",
+      "score": 24,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 6098.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 15,
+          "detail": {
+            "強気開示": "自社株買い",
+            "開示件数": "1件 (直近72h以内)"
+          },
+          "evidence": 65,
+          "events": [
+            {
+              "type": "BUYBACK",
+              "date": "2026-12-02",
+              "filing_date": "2026-12-02 11:00:00",
+              "actor": "リクルートＨＤ",
+              "title": "自社株買い",
+              "label": "自己株式立会外買付取引(ToSTNeT-3)による自己株式の取得結果について",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590376.pdf",
+              "is_bullish": true,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": -11
     },
     {
       "symbol": "9432",
@@ -3758,7 +3758,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 4475.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
