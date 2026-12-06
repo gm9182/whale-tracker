@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:56:08.125526+00:00",
+  "generated_at": "2026-12-06T03:00:22.915661+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -715,7 +715,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 2,
-          "sell_count": 7,
+          "sell_count": 5,
           "evidence": 50,
           "events": [
             {
@@ -1060,7 +1060,7 @@
             "大型売却警戒": "4件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 9,
+          "sell_count": 8,
           "evidence": 40,
           "events": [
             {
@@ -1150,17 +1150,6 @@
               "price": 351.36,
               "value": 842912,
               "label": "2,399株 @ $351.36 ($842,912)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-03",
-              "filing_date": "2026-11-05",
-              "actor": "Newstead Jennifer",
-              "title": "SVP, GC and Government Affairs",
-              "shares": 2399,
-              "price": 325.75,
-              "value": 781474,
-              "label": "2,399株 @ $325.75 ($781,474)"
             }
           ]
         },
@@ -1903,7 +1892,7 @@
             "大型売却警戒": "3件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 12,
+          "sell_count": 10,
           "evidence": 40,
           "events": [
             {
@@ -2178,10 +2167,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "3件の$1M+売却"
+            "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 13,
+          "sell_count": 11,
           "evidence": 40,
           "events": [
             {
@@ -2238,28 +2227,6 @@
               "price": 73.98,
               "value": 528883,
               "label": "7,149株 @ $73.98 ($528,883)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-04",
-              "filing_date": "2026-11-05",
-              "actor": "PLATT IRA J.",
-              "title": "Insider",
-              "shares": 15000,
-              "price": 74.32,
-              "value": 1114800,
-              "label": "15,000株 @ $74.32 ($1,114,800)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-04",
-              "filing_date": "2026-11-05",
-              "actor": "PLATT IRA J.",
-              "title": "Insider",
-              "shares": 14640,
-              "price": 77.21,
-              "value": 1130354,
-              "label": "14,640株 @ $77.21 ($1,130,354)"
             }
           ]
         },
@@ -3721,10 +3688,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "2件の$1M+売却"
+            "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 3,
+          "sell_count": 1,
           "evidence": 40,
           "events": [
             {
@@ -3737,28 +3704,6 @@
               "price": 63.62,
               "value": 1737551,
               "label": "27,312株 @ $63.62 ($1,737,551)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-04",
-              "filing_date": "2026-11-05",
-              "actor": "SARANDOS THEODORE A",
-              "title": "Co-CEO",
-              "shares": 27312,
-              "price": 66.2,
-              "value": 1808048,
-              "label": "27,312株 @ $66.20 ($1,808,048)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-04",
-              "filing_date": "2026-11-05",
-              "actor": "Neumann Spencer Adam",
-              "title": "Chief Financial Officer",
-              "shares": 9253,
-              "price": 66.15,
-              "value": 612109,
-              "label": "9,253株 @ $66.15 ($612,109)"
             }
           ]
         },
@@ -3816,7 +3761,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 9,
+          "sell_count": 8,
           "evidence": 40,
           "events": [
             {
@@ -4160,10 +4105,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "10件の$1M+売却"
+            "大型売却警戒": "7件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 14,
+          "sell_count": 11,
           "evidence": 40,
           "events": [
             {
@@ -4689,10 +4634,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "3件の$1M+売却"
+            "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 5,
+          "sell_count": 3,
           "evidence": 40,
           "events": [
             {
@@ -4716,28 +4661,6 @@
               "price": 337.25,
               "value": 2469007,
               "label": "7,321株 @ $337.25 ($2,469,007)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-04",
-              "filing_date": "2026-11-05",
-              "actor": "Giglietti Robert M.",
-              "title": "Vice President",
-              "shares": 3780,
-              "price": 332.12,
-              "value": 1255413,
-              "label": "3,780株 @ $332.12 ($1,255,413)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-04",
-              "filing_date": "2026-11-05",
-              "actor": "Giglietti Robert M.",
-              "title": "Vice President",
-              "shares": 11016,
-              "price": 332.69,
-              "value": 3664913,
-              "label": "11,016株 @ $332.69 ($3,664,913)"
             }
           ]
         },
