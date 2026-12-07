@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:51:46.597565+09:00",
+  "generated_at": "2026-12-08T05:37:06.443612+09:00",
   "market": "JP",
   "total": 59,
   "tickers": [
@@ -379,7 +379,7 @@
           "score": 30,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近12h以内)"
+            "開示件数": "1件 (直近16h以内)"
           },
           "evidence": 80,
           "events": [
@@ -425,7 +425,7 @@
           "events": []
         }
       },
-      "score_change": 48
+      "score_change": 0
     },
     {
       "symbol": "7203",
@@ -484,7 +484,7 @@
           "events": []
         }
       },
-      "score_change": -24
+      "score_change": 0
     },
     {
       "symbol": "9432",
@@ -1546,7 +1546,7 @@
           "events": []
         }
       },
-      "score_change": -22
+      "score_change": 0
     },
     {
       "symbol": "9434",
@@ -1841,7 +1841,7 @@
           "events": []
         }
       },
-      "score_change": -24
+      "score_change": 0
     },
     {
       "symbol": "4519",
