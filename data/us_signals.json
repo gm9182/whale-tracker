@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:42:14.004510+00:00",
+  "generated_at": "2026-12-13T09:28:44.055078+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -758,7 +758,7 @@
             "最大買付": "Insider: $500,067"
           },
           "buy_count": 1,
-          "sell_count": 1,
+          "sell_count": 0,
           "evidence": 45,
           "events": [
             {
@@ -771,17 +771,6 @@
               "price": 166.69,
               "value": 500067,
               "label": "3,000株 @ $166.69 ($500,067)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-09",
-              "filing_date": "2026-11-12",
-              "actor": "Raymond David Christopher",
-              "title": "EVP, Pres. &amp; CEO, BGS",
-              "shares": 2994,
-              "price": 174.91,
-              "value": 523665,
-              "label": "2,994株 @ $174.91 ($523,665)"
             }
           ]
         },
@@ -1012,7 +1001,7 @@
             "大型売却警戒": "4件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 9,
+          "sell_count": 8,
           "evidence": 40,
           "events": [
             {
@@ -1102,17 +1091,6 @@
               "price": 353.43,
               "value": 18805303,
               "label": "53,208株 @ $353.43 ($18,805,303)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-10",
-              "filing_date": "2026-11-12",
-              "actor": "Newstead Jennifer",
-              "title": "SVP, GC and Government Affairs",
-              "shares": 2399,
-              "price": 351.36,
-              "value": 842912,
-              "label": "2,399株 @ $351.36 ($842,912)"
             }
           ]
         },
@@ -1167,24 +1145,12 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 1,
-          "evidence": 40,
-          "events": [
-            {
-              "type": "SELL",
-              "date": "2026-11-10",
-              "filing_date": "2026-11-12",
-              "actor": "Numoto Takeshi",
-              "title": "EVP, Chief Marketing Officer",
-              "shares": 5000,
-              "price": 531.0,
-              "value": 2655000,
-              "label": "5,000株 @ $531.00 ($2,655,000)"
-            }
-          ]
+          "sell_count": 0,
+          "events": []
         },
         "filing13d": {
           "active": false,
@@ -2122,7 +2088,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 17,
+          "sell_count": 11,
           "evidence": 40,
           "events": [
             {
@@ -2190,28 +2156,6 @@
               "price": 73.89,
               "value": 766017,
               "label": "10,367株 @ $73.89 ($766,017)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-10",
-              "filing_date": "2026-11-12",
-              "actor": "QUAYLE J DANFORTH",
-              "title": "Insider",
-              "shares": 8179,
-              "price": 73.01,
-              "value": 597148,
-              "label": "8,179株 @ $73.01 ($597,148)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-10",
-              "filing_date": "2026-11-12",
-              "actor": "QUAYLE J DANFORTH",
-              "title": "Insider",
-              "shares": 7149,
-              "price": 73.98,
-              "value": 528883,
-              "label": "7,149株 @ $73.98 ($528,883)"
             }
           ]
         },
@@ -4044,10 +3988,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "7件の$1M+売却"
+            "大型売却警戒": "6件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 10,
+          "sell_count": 9,
           "evidence": 40,
           "events": [
             {
@@ -4137,17 +4081,6 @@
               "price": 405.0,
               "value": 1622025,
               "label": "4,005株 @ $405.00 ($1,622,025)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-10",
-              "filing_date": "2026-11-12",
-              "actor": "Fabara Paul D",
-              "title": "CHIEF RISK &amp; CLIENT SVCS OFC",
-              "shares": 3401,
-              "price": 423.09,
-              "value": 1438929,
-              "label": "3,401株 @ $423.09 ($1,438,929)"
             }
           ]
         },
@@ -4562,10 +4495,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "2件の$1M+売却"
+            "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 4,
+          "sell_count": 2,
           "evidence": 40,
           "events": [
             {
@@ -4589,17 +4522,6 @@
               "price": 324.84,
               "value": 657151,
               "label": "2,023株 @ $324.84 ($657,151)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-11",
-              "filing_date": "2026-11-12",
-              "actor": "CULP H LAWRENCE JR",
-              "title": "Chairman and CEO",
-              "shares": 7321,
-              "price": 337.25,
-              "value": 2469007,
-              "label": "7,321株 @ $337.25 ($2,469,007)"
             }
           ]
         },
@@ -4978,10 +4900,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "3件の$1M+売却"
+            "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 4,
+          "sell_count": 2,
           "evidence": 40,
           "events": [
             {
@@ -5005,28 +4927,6 @@
               "price": 212.14,
               "value": 1272822,
               "label": "6,000株 @ $212.14 ($1,272,822)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-10",
-              "filing_date": "2026-11-12",
-              "actor": "NELSON MARK A",
-              "title": "Vice Chairman",
-              "shares": 81900,
-              "price": 210.47,
-              "value": 17237771,
-              "label": "81,900株 @ $210.47 ($17,237,771)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-10",
-              "filing_date": "2026-11-12",
-              "actor": "NELSON MARK A",
-              "title": "Vice Chairman",
-              "shares": 30100,
-              "price": 210.48,
-              "value": 6335532,
-              "label": "30,100株 @ $210.48 ($6,335,532)"
             }
           ]
         },
@@ -5755,24 +5655,12 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 1,
-          "evidence": 40,
-          "events": [
-            {
-              "type": "SELL",
-              "date": "2026-11-09",
-              "filing_date": "2026-11-12",
-              "actor": "Stewart Jeffrey Ryan",
-              "title": "EVP, CHIEF COMMERCIAL OFFICER",
-              "shares": 40619,
-              "price": 293.6,
-              "value": 11925738,
-              "label": "40,619株 @ $293.60 ($11,925,738)"
-            }
-          ]
+          "sell_count": 0,
+          "events": []
         },
         "filing13d": {
           "active": false,
@@ -6067,7 +5955,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 2,
+          "sell_count": 1,
           "evidence": 40,
           "events": [
             {
@@ -6080,17 +5968,6 @@
               "price": 1096.01,
               "value": 829064,
               "label": "756株 @ $1096.01 ($829,064)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-11",
-              "filing_date": "2026-11-12",
-              "actor": "Jones Teresa A.",
-              "title": "Executive Vice President",
-              "shares": 900,
-              "price": 1083.95,
-              "value": 975557,
-              "label": "900株 @ $1083.95 ($975,557)"
             }
           ]
         },
@@ -6472,7 +6349,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 2,
+          "sell_count": 1,
           "evidence": 40,
           "events": []
         },
