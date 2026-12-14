@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:28:44.055078+00:00",
+  "generated_at": "2026-12-14T11:29:40.512063+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -4309,24 +4309,12 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
-          "buy_count": 1,
+          "evidence": 0,
+          "buy_count": 0,
           "sell_count": 0,
-          "evidence": 40,
-          "events": [
-            {
-              "type": "BUY",
-              "date": "2026-11-12",
-              "filing_date": "2026-11-13",
-              "actor": "MacLennan David",
-              "title": "Director",
-              "shares": 350,
-              "price": 596.1,
-              "value": 208635,
-              "label": "350株 @ $596.10 ($208,635)"
-            }
-          ]
+          "events": []
         },
         "filing13d": {
           "active": false,
@@ -4903,7 +4891,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 2,
+          "sell_count": 1,
           "evidence": 40,
           "events": [
             {
@@ -4916,17 +4904,6 @@
               "price": 205.71,
               "value": 985350,
               "label": "4,790株 @ $205.71 ($985,350)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-11",
-              "filing_date": "2026-11-13",
-              "actor": "Booth Thomas Ryder",
-              "title": "Chief Technology &amp; Eng Ofr",
-              "shares": 6000,
-              "price": 212.14,
-              "value": 1272822,
-              "label": "6,000株 @ $212.14 ($1,272,822)"
             }
           ]
         },
@@ -5225,24 +5202,12 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 1,
-          "evidence": 40,
-          "events": [
-            {
-              "type": "SELL",
-              "date": "2026-11-12",
-              "filing_date": "2026-11-13",
-              "actor": "Forminard Elizabeth",
-              "title": "EVP, Chief Legal Officer",
-              "shares": 13072,
-              "price": 284.39,
-              "value": 3717546,
-              "label": "13,072株 @ $284.39 ($3,717,546)"
-            }
-          ]
+          "sell_count": 0,
+          "events": []
         },
         "filing13d": {
           "active": false,
@@ -5952,24 +5917,12 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 1,
-          "evidence": 40,
-          "events": [
-            {
-              "type": "SELL",
-              "date": "2026-11-12",
-              "filing_date": "2026-11-13",
-              "actor": "George Sarah Catherine",
-              "title": "Executive Vice President",
-              "shares": 756,
-              "price": 1096.01,
-              "value": 829064,
-              "label": "756株 @ $1096.01 ($829,064)"
-            }
-          ]
+          "sell_count": 0,
+          "events": []
         },
         "filing13d": {
           "active": false,
