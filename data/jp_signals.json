@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:17:30.069695+09:00",
+  "generated_at": "2026-12-18T16:40:07.432283+09:00",
   "market": "JP",
   "total": 59,
   "tickers": [
@@ -28,7 +28,7 @@
           "score": 38,
           "detail": {
             "強気開示": "上方修正",
-            "開示件数": "4件 (直近43h以内)"
+            "開示件数": "4件 (直近49h以内)"
           },
           "evidence": 88,
           "events": [
@@ -107,13 +107,13 @@
           "events": []
         }
       },
-      "score_change": 61
+      "score_change": 0
     },
     {
       "symbol": "5831",
       "name": "しずおかフィナンシャル",
       "market": "JP",
-      "score": 48,
+      "score": 35,
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
@@ -131,12 +131,12 @@
         },
         "tdnet": {
           "active": true,
-          "score": 30,
+          "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近19h以内)"
+            "開示件数": "1件 (直近25h以内)"
           },
-          "evidence": 80,
+          "evidence": 72,
           "events": [
             {
               "type": "BUYBACK",
@@ -180,13 +180,13 @@
           "events": []
         }
       },
-      "score_change": 0
+      "score_change": -13
     },
     {
       "symbol": "4751",
       "name": "サイバーエージェント",
       "market": "JP",
-      "score": 48,
+      "score": 35,
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
@@ -204,12 +204,12 @@
         },
         "tdnet": {
           "active": true,
-          "score": 30,
+          "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近19h以内)"
+            "開示件数": "1件 (直近25h以内)"
           },
-          "evidence": 80,
+          "evidence": 72,
           "events": [
             {
               "type": "BUYBACK",
@@ -253,7 +253,7 @@
           "events": []
         }
       },
-      "score_change": 0
+      "score_change": -13
     },
     {
       "symbol": "7203",
@@ -263,7 +263,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 7203.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -322,7 +322,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 9432.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -381,7 +381,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 6758.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -440,7 +440,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 8306.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -499,7 +499,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 9984.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3154,7 +3154,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 4475.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3213,7 +3213,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 4424.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3272,7 +3272,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 9519.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3331,7 +3331,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 5401.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3390,7 +3390,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 5713.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
@@ -3449,7 +3449,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 5020.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
