@@ -1,8 +1,134 @@
 {
-  "generated_at": "2026-12-19T01:07:19.296598+00:00",
+  "generated_at": "2026-12-19T06:01:32.691665+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
+    {
+      "symbol": "BRK.B",
+      "market": "US",
+      "score": 52,
+      "tier": "monitor",
+      "tier_label": "👀 MONITOR",
+      "price": 0,
+      "prev_close": 0,
+      "vol_ratio": 0,
+      "signals": {
+        "insider": {
+          "active": true,
+          "score": 35,
+          "detail": {
+            "最大買付": "Insider: $160,086,116",
+            "10%超保有者": "6件の買い"
+          },
+          "buy_count": 6,
+          "sell_count": 0,
+          "evidence": 75,
+          "events": [
+            {
+              "type": "BUY",
+              "date": "2026-12-18",
+              "filing_date": "2026-12-18",
+              "actor": "BERKSHIRE HATHAWAY INC",
+              "title": "10% Owner",
+              "shares": 174381,
+              "price": 80.22,
+              "value": 13989157,
+              "label": "174,381株 @ $80.22 ($13,989,157)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-18",
+              "filing_date": "2026-12-18",
+              "actor": "BERKSHIRE HATHAWAY INC",
+              "title": "10% Owner",
+              "shares": 1961061,
+              "price": 81.63,
+              "value": 160086115,
+              "label": "1,961,061株 @ $81.63 ($160,086,115)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-18",
+              "filing_date": "2026-12-18",
+              "actor": "BERKSHIRE HATHAWAY INC",
+              "title": "10% Owner",
+              "shares": 274376,
+              "price": 81.97,
+              "value": 22490353,
+              "label": "274,376株 @ $81.97 ($22,490,353)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-17",
+              "filing_date": "2026-12-18",
+              "actor": "BERKSHIRE HATHAWAY INC",
+              "title": "10% Owner",
+              "shares": 288396,
+              "price": 79.4,
+              "value": 22897719,
+              "label": "288,396株 @ $79.40 ($22,897,719)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-17",
+              "filing_date": "2026-12-18",
+              "actor": "BERKSHIRE HATHAWAY INC",
+              "title": "10% Owner",
+              "shares": 377258,
+              "price": 79.99,
+              "value": 30177659,
+              "label": "377,258株 @ $79.99 ($30,177,659)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-16",
+              "filing_date": "2026-12-18",
+              "actor": "BERKSHIRE HATHAWAY INC",
+              "title": "10% Owner",
+              "shares": 740290,
+              "price": 79.4,
+              "value": 58775546,
+              "label": "740,290株 @ $79.40 ($58,775,546)"
+            }
+          ]
+        },
+        "filing13d": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に5%超保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "options": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "オプション異常出来高なし"
+          },
+          "evidence": 0,
+          "events": [],
+          "sweep_signals": []
+        },
+        "darkpool": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "ダークプール特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "filing13f": {
+          "active": false,
+          "score": 0,
+          "detail": {},
+          "evidence": 0
+        }
+      },
+      "score_change": 52
+    },
     {
       "symbol": "TSM",
       "market": "US",
@@ -350,7 +476,7 @@
       "tier_label": "LOW",
       "price": 46.56,
       "prev_close": 48.91,
-      "vol_ratio": 1.81,
+      "vol_ratio": 1.82,
       "signals": {
         "insider": {
           "active": true,
@@ -497,7 +623,7 @@
       "tier_label": "LOW",
       "price": 204.26,
       "prev_close": 156.67,
-      "vol_ratio": 1.97,
+      "vol_ratio": 1.98,
       "signals": {
         "insider": {
           "active": true,
@@ -1043,7 +1169,7 @@
       "tier_label": "LOW",
       "price": 337.76,
       "prev_close": 352.45,
-      "vol_ratio": 2.97,
+      "vol_ratio": 2.98,
       "signals": {
         "insider": {
           "active": false,
@@ -1179,7 +1305,7 @@
       "tier_label": "LOW",
       "price": 452.15,
       "prev_close": 508.29,
-      "vol_ratio": 2.07,
+      "vol_ratio": 2.08,
       "signals": {
         "insider": {
           "active": false,
@@ -1237,7 +1363,7 @@
       "tier_label": "LOW",
       "price": 282.49,
       "prev_close": 282.44,
-      "vol_ratio": 1.48,
+      "vol_ratio": 1.52,
       "signals": {
         "insider": {
           "active": false,
@@ -1659,7 +1785,7 @@
       "tier_label": "LOW",
       "price": 391.05,
       "prev_close": 354.05,
-      "vol_ratio": 2.65,
+      "vol_ratio": 2.68,
       "signals": {
         "insider": {
           "active": false,
@@ -1886,7 +2012,7 @@
       "tier_label": "LOW",
       "price": 107.84,
       "prev_close": 94.09,
-      "vol_ratio": 2.88,
+      "vol_ratio": 2.89,
       "signals": {
         "insider": {
           "active": false,
@@ -1989,7 +2115,7 @@
       "tier_label": "LOW",
       "price": 5.04,
       "prev_close": 6.56,
-      "vol_ratio": 0.96,
+      "vol_ratio": 0.97,
       "signals": {
         "insider": {
           "active": false,
@@ -2450,7 +2576,7 @@
       "tier_label": "LOW",
       "price": 374.83,
       "prev_close": 300.91,
-      "vol_ratio": 1.21,
+      "vol_ratio": 1.22,
       "signals": {
         "insider": {
           "active": false,
@@ -2722,7 +2848,7 @@
       "tier_label": "LOW",
       "price": 270.38,
       "prev_close": 306.71,
-      "vol_ratio": 0.73,
+      "vol_ratio": 0.74,
       "signals": {
         "insider": {
           "active": false,
@@ -2836,7 +2962,7 @@
       "tier_label": "LOW",
       "price": 165.71,
       "prev_close": 139.42,
-      "vol_ratio": 1.8,
+      "vol_ratio": 1.81,
       "signals": {
         "insider": {
           "active": false,
@@ -3515,7 +3641,7 @@
       "tier_label": "LOW",
       "price": 1434.43,
       "prev_close": 1395.27,
-      "vol_ratio": 1.4,
+      "vol_ratio": 1.41,
       "signals": {
         "insider": {
           "active": false,
@@ -3573,7 +3699,7 @@
       "tier_label": "LOW",
       "price": 61.53,
       "prev_close": 59.82,
-      "vol_ratio": 2.04,
+      "vol_ratio": 2.06,
       "signals": {
         "insider": {
           "active": false,
@@ -3631,7 +3757,7 @@
       "tier_label": "LOW",
       "price": 129.12,
       "prev_close": 122.36,
-      "vol_ratio": 1.68,
+      "vol_ratio": 1.75,
       "signals": {
         "insider": {
           "active": false,
@@ -3828,65 +3954,7 @@
       "tier_label": "LOW",
       "price": 168.21,
       "prev_close": 181.17,
-      "vol_ratio": 1.76,
-      "signals": {
-        "insider": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間にシグナルなし"
-          },
-          "evidence": 0,
-          "buy_count": 0,
-          "sell_count": 0,
-          "events": []
-        },
-        "filing13d": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に5%超保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "options": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "オプション異常出来高なし"
-          },
-          "evidence": 0,
-          "events": [],
-          "sweep_signals": []
-        },
-        "darkpool": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "ダークプール特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "filing13f": {
-          "active": false,
-          "score": 0,
-          "detail": {},
-          "evidence": 0
-        }
-      },
-      "score_change": 0
-    },
-    {
-      "symbol": "BRK.B",
-      "market": "US",
-      "score": 0,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 0,
-      "vol_ratio": 0,
+      "vol_ratio": 1.77,
       "signals": {
         "insider": {
           "active": false,
@@ -4149,7 +4217,7 @@
       "tier_label": "LOW",
       "price": 55.37,
       "prev_close": 57.89,
-      "vol_ratio": 2.07,
+      "vol_ratio": 2.08,
       "signals": {
         "insider": {
           "active": false,
@@ -4313,7 +4381,7 @@
           "evidence": 0
         }
       },
-      "score_change": -8
+      "score_change": 0
     },
     {
       "symbol": "CAT",
@@ -4439,7 +4507,7 @@
       "tier_label": "LOW",
       "price": 227.5,
       "prev_close": 222.7,
-      "vol_ratio": 2.46,
+      "vol_ratio": 2.48,
       "signals": {
         "insider": {
           "active": false,
@@ -4497,7 +4565,7 @@
       "tier_label": "LOW",
       "price": 339.44,
       "prev_close": 328.1,
-      "vol_ratio": 1.65,
+      "vol_ratio": 1.77,
       "signals": {
         "insider": {
           "active": false,
@@ -4625,7 +4693,7 @@
       "tier_label": "LOW",
       "price": 85.1,
       "prev_close": 82.13,
-      "vol_ratio": 7.51,
+      "vol_ratio": 7.6,
       "signals": {
         "insider": {
           "active": false,
@@ -4833,7 +4901,7 @@
       "tier_label": "LOW",
       "price": 154.31,
       "prev_close": 160.58,
-      "vol_ratio": 2.42,
+      "vol_ratio": 2.43,
       "signals": {
         "insider": {
           "active": false,
@@ -4891,7 +4959,7 @@
       "tier_label": "LOW",
       "price": 200.57,
       "prev_close": 205.88,
-      "vol_ratio": 2.36,
+      "vol_ratio": 2.39,
       "signals": {
         "insider": {
           "active": false,
@@ -4961,7 +5029,7 @@
       "tier_label": "LOW",
       "price": 50.14,
       "prev_close": 53.76,
-      "vol_ratio": 1.47,
+      "vol_ratio": 1.6,
       "signals": {
         "insider": {
           "active": false,
@@ -5205,7 +5273,7 @@
       "tier_label": "LOW",
       "price": 254.11,
       "prev_close": 272.7,
-      "vol_ratio": 1.82,
+      "vol_ratio": 1.87,
       "signals": {
         "insider": {
           "active": false,
@@ -5321,7 +5389,7 @@
       "tier_label": "LOW",
       "price": 136.02,
       "prev_close": 137.78,
-      "vol_ratio": 1.58,
+      "vol_ratio": 1.63,
       "signals": {
         "insider": {
           "active": false,
@@ -5379,7 +5447,7 @@
       "tier_label": "LOW",
       "price": 1315.0,
       "prev_close": 1382.75,
-      "vol_ratio": 1.76,
+      "vol_ratio": 1.81,
       "signals": {
         "insider": {
           "active": false,
@@ -5437,7 +5505,7 @@
       "tier_label": "LOW",
       "price": 347.28,
       "prev_close": 349.91,
-      "vol_ratio": 1.1,
+      "vol_ratio": 1.11,
       "signals": {
         "insider": {
           "active": false,
@@ -5919,7 +5987,7 @@
       "tier_label": "LOW",
       "price": 1041.02,
       "prev_close": 1096.62,
-      "vol_ratio": 1.96,
+      "vol_ratio": 2.01,
       "signals": {
         "insider": {
           "active": false,
@@ -6022,7 +6090,7 @@
       "tier_label": "LOW",
       "price": 332.2,
       "prev_close": 337.64,
-      "vol_ratio": 1.74,
+      "vol_ratio": 1.76,
       "signals": {
         "insider": {
           "active": false,
@@ -6114,7 +6182,7 @@
       "tier_label": "LOW",
       "price": 218.2,
       "prev_close": 222.78,
-      "vol_ratio": 1.61,
+      "vol_ratio": 1.63,
       "signals": {
         "insider": {
           "active": false,
@@ -6346,7 +6414,7 @@
       "tier_label": "LOW",
       "price": 282.6,
       "prev_close": 274.03,
-      "vol_ratio": 1.78,
+      "vol_ratio": 1.81,
       "signals": {
         "insider": {
           "active": false,
