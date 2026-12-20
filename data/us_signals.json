@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:19:09.494624+00:00",
+  "generated_at": "2026-12-20T00:22:17.403260+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -800,10 +800,10 @@
           "score": 10,
           "detail": {
             "最大買付": "Insider: $14,941,777",
-            "大型売却警戒": "4件の$1M+売却"
+            "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 3,
-          "sell_count": 12,
+          "sell_count": 7,
           "evidence": 50,
           "events": [
             {
@@ -860,39 +860,6 @@
               "price": 62.89,
               "value": 338429,
               "label": "5,381株 @ $62.89 ($338,429)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-17",
-              "filing_date": "2026-11-19",
-              "actor": "Bhatt Baiju",
-              "title": "Insider",
-              "shares": 19900,
-              "price": 67.99,
-              "value": 1352951,
-              "label": "19,900株 @ $67.99 ($1,352,951)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-17",
-              "filing_date": "2026-11-19",
-              "actor": "Bhatt Baiju",
-              "title": "Insider",
-              "shares": 30387,
-              "price": 68.72,
-              "value": 2088310,
-              "label": "30,387株 @ $68.72 ($2,088,310)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-17",
-              "filing_date": "2026-11-19",
-              "actor": "Bhatt Baiju",
-              "title": "Insider",
-              "shares": 12788,
-              "price": 70.87,
-              "value": 906345,
-              "label": "12,788株 @ $70.87 ($906,345)"
             }
           ]
         },
@@ -1178,7 +1145,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 8,
+          "sell_count": 7,
           "evidence": 40,
           "events": [
             {
@@ -1246,17 +1213,6 @@
               "price": 347.56,
               "value": 833448,
               "label": "2,398株 @ $347.56 ($833,448)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-17",
-              "filing_date": "2026-11-19",
-              "actor": "Newstead Jennifer",
-              "title": "SVP, GC and Government Affairs",
-              "shares": 2398,
-              "price": 352.77,
-              "value": 845942,
-              "label": "2,398株 @ $352.77 ($845,942)"
             }
           ]
         },
@@ -1669,7 +1625,7 @@
             "大型売却警戒": "4件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 13,
+          "sell_count": 12,
           "evidence": 40,
           "events": [
             {
@@ -3558,7 +3514,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 17,
+          "sell_count": 8,
           "evidence": 40,
           "events": [
             {
@@ -4226,7 +4182,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 5,
+          "sell_count": 4,
           "evidence": 40,
           "events": []
         },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:26:37.480479+09:00",
+  "generated_at": "2026-12-20T09:26:26.834676+09:00",
   "market": "JP",
   "total": 59,
   "tickers": [
@@ -107,7 +107,7 @@
           "events": []
         }
       },
-      "score_change": -21
+      "score_change": 0
     },
     {
       "symbol": "5831",
@@ -134,7 +134,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近53h以内)"
+            "開示件数": "1件 (直近66h以内)"
           },
           "evidence": 72,
           "events": [
@@ -207,7 +207,7 @@
           "score": 22,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近53h以内)"
+            "開示件数": "1件 (直近66h以内)"
           },
           "evidence": 72,
           "events": [
@@ -3154,7 +3154,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 4475.0,
+      "prev_close": 0,
       "change_pct": 0,
       "signals": {
         "holdings": {
