@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:22:17.403260+00:00",
+  "generated_at": "2026-12-21T03:06:27.290884+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -482,10 +482,10 @@
           "active": true,
           "score": 15,
           "detail": {
-            "10%超保有者": "8件の買い"
+            "10%超保有者": "4件の買い"
           },
-          "buy_count": 8,
-          "sell_count": 8,
+          "buy_count": 4,
+          "sell_count": 3,
           "evidence": 55,
           "events": [
             {
@@ -520,50 +520,6 @@
               "price": 10.16,
               "value": 121,
               "label": "12株 @ $10.16 ($121)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "BANK OF AMERICA CORP /DE/",
-              "title": "10% Owner",
-              "shares": 194,
-              "price": 10.07,
-              "value": 1953,
-              "label": "194株 @ $10.07 ($1,953)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "BANK OF AMERICA CORP /DE/",
-              "title": "10% Owner",
-              "shares": 47,
-              "price": 8.52,
-              "value": 400,
-              "label": "47株 @ $8.52 ($400)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "BANK OF AMERICA CORP /DE/",
-              "title": "10% Owner",
-              "shares": 288,
-              "price": 9.13,
-              "value": 2630,
-              "label": "288株 @ $9.13 ($2,630)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "BANK OF AMERICA CORP /DE/",
-              "title": "10% Owner",
-              "shares": 797,
-              "price": 5.79,
-              "value": 4610,
-              "label": "797株 @ $5.79 ($4,610)"
             },
             {
               "type": "BUY",
@@ -3722,32 +3678,9 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 10,
+          "sell_count": 7,
           "evidence": 40,
-          "events": [
-            {
-              "type": "SELL",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "IGER ROBERT A",
-              "title": "Insider",
-              "shares": 321694,
-              "price": 122.82,
-              "value": 39510457,
-              "label": "321,694株 @ $122.82 ($39,510,457)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "Roeder Paul M",
-              "title": "Sr EVP and Chief Comm Officer",
-              "shares": 4854,
-              "price": 123.16,
-              "value": 597818,
-              "label": "4,854株 @ $123.16 ($597,818)"
-            }
-          ]
+          "events": []
         },
         "filing13d": {
           "active": false,
@@ -4655,10 +4588,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "3件の$1M+売却"
+            "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 3,
+          "sell_count": 2,
           "evidence": 40,
           "events": [
             {
@@ -4682,17 +4615,6 @@
               "price": 85.0,
               "value": 1849515,
               "label": "21,759株 @ $85.00 ($1,849,515)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "Jacobson Paul A",
-              "title": "Executive Vice President &amp; CFO",
-              "shares": 13894,
-              "price": 85.0,
-              "value": 1180990,
-              "label": "13,894株 @ $85.00 ($1,180,990)"
             }
           ]
         },
@@ -5824,10 +5746,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "6件の$1M+売却"
+            "大型売却警戒": "5件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 7,
+          "sell_count": 6,
           "evidence": 40,
           "events": [
             {
@@ -5884,17 +5806,6 @@
               "price": 175.51,
               "value": 4387735,
               "label": "25,000株 @ $175.51 ($4,387,735)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-19",
-              "filing_date": "2026-11-20",
-              "actor": "Lee James",
-              "title": "Executive Officer",
-              "shares": 17401,
-              "price": 166.12,
-              "value": 2890629,
-              "label": "17,401株 @ $166.12 ($2,890,629)"
             }
           ]
         },
@@ -6052,10 +5963,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "3件の$1M+売却"
+            "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 4,
+          "sell_count": 3,
           "evidence": 40,
           "events": [
             {
@@ -6079,17 +5990,6 @@
               "price": 346.68,
               "value": 1040040,
               "label": "3,000株 @ $346.68 ($1,040,040)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-18",
-              "filing_date": "2026-11-20",
-              "actor": "Decker Edward P.",
-              "title": "Chair",
-              "shares": 19350,
-              "price": 338.53,
-              "value": 6550555,
-              "label": "19,350株 @ $338.53 ($6,550,555)"
             }
           ]
         },

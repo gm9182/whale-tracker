@@ -1,119 +1,13 @@
 {
-  "generated_at": "2026-12-20T09:26:26.834676+09:00",
+  "generated_at": "2026-12-21T12:09:48.936863+09:00",
   "market": "JP",
   "total": 59,
   "tickers": [
     {
-      "symbol": "6594",
-      "name": "ニデック",
-      "market": "JP",
-      "score": 40,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 6594.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": true,
-          "score": 25,
-          "detail": {
-            "強気開示": "上方修正",
-            "開示件数": "4件 (直近72h以内)"
-          },
-          "evidence": 75,
-          "events": [
-            {
-              "type": "EARNINGS",
-              "date": "2026-12-16",
-              "filing_date": "2026-12-16 15:40:00",
-              "actor": "ニデック",
-              "title": "決算短信",
-              "label": "2027年３月期第１四半期決算短信及び2027年３月期半期報告書のレビュー結論不表明に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597465.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            },
-            {
-              "type": "UPWARD",
-              "date": "2026-12-16",
-              "filing_date": "2026-12-16 15:40:00",
-              "actor": "ニデック",
-              "title": "上方修正",
-              "label": "2027年３月期第２四半期連結業績予想と実績との差異及び通期連結業績予想の修正に関するお知らせ",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597499.pdf",
-              "is_bullish": true,
-              "is_bearish": false
-            },
-            {
-              "type": "EARNINGS",
-              "date": "2026-12-16",
-              "filing_date": "2026-12-16 15:40:00",
-              "actor": "ニデック",
-              "title": "決算短信",
-              "label": "2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597748.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            },
-            {
-              "type": "EARNINGS",
-              "date": "2026-12-16",
-              "filing_date": "2026-12-16 15:40:00",
-              "actor": "ニデック",
-              "title": "決算短信",
-              "label": "2027年3月期 第1四半期決算短信〔ＩＦＲＳ〕（連結）",
-              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261216597740.pdf",
-              "is_bullish": false,
-              "is_bearish": false
-            }
-          ],
-          "direction": "bullish"
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
       "symbol": "5831",
       "name": "しずおかフィナンシャル",
       "market": "JP",
-      "score": 35,
+      "score": 24,
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
@@ -131,12 +25,12 @@
         },
         "tdnet": {
           "active": true,
-          "score": 22,
+          "score": 15,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近66h以内)"
+            "開示件数": "1件 (直近72h以内)"
           },
-          "evidence": 72,
+          "evidence": 65,
           "events": [
             {
               "type": "BUYBACK",
@@ -180,13 +74,13 @@
           "events": []
         }
       },
-      "score_change": 0
+      "score_change": -11
     },
     {
       "symbol": "4751",
       "name": "サイバーエージェント",
       "market": "JP",
-      "score": 35,
+      "score": 24,
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
@@ -204,12 +98,12 @@
         },
         "tdnet": {
           "active": true,
-          "score": 22,
+          "score": 15,
           "detail": {
             "強気開示": "自社株買い",
-            "開示件数": "1件 (直近66h以内)"
+            "開示件数": "1件 (直近72h以内)"
           },
-          "evidence": 72,
+          "evidence": 65,
           "events": [
             {
               "type": "BUYBACK",
@@ -253,7 +147,79 @@
           "events": []
         }
       },
-      "score_change": 0
+      "score_change": -11
+    },
+    {
+      "symbol": "8411",
+      "name": "みずほフィナンシャル",
+      "market": "JP",
+      "score": 8,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 8411.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": true,
+          "score": 5,
+          "detail": {
+            "開示件数": "1件 (直近3h以内)"
+          },
+          "evidence": 55,
+          "events": [
+            {
+              "type": "EARNINGS",
+              "date": "2026-12-21",
+              "filing_date": "2026-12-21 08:45:00",
+              "actor": "みずほ",
+              "title": "決算短信",
+              "label": "2027年3月期中間決算短信〔米国会計基準〕(連結）",
+              "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598861.pdf",
+              "is_bullish": false,
+              "is_bearish": false
+            }
+          ],
+          "direction": "bullish"
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": 8
     },
     {
       "symbol": "7203",
@@ -964,65 +930,6 @@
       "score_change": 0
     },
     {
-      "symbol": "8411",
-      "name": "みずほフィナンシャル",
-      "market": "JP",
-      "score": 0,
-      "tier": "low",
-      "tier_label": "LOW",
-      "price": 0,
-      "prev_close": 8411.0,
-      "change_pct": 0,
-      "signals": {
-        "holdings": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "直近期間に大量保有報告なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "tdnet": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "適時開示なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "volume": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "出来高に特異性なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "short": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "空売り残高0.5%超なし"
-          },
-          "evidence": 0,
-          "events": []
-        },
-        "margin": {
-          "active": false,
-          "score": 0,
-          "detail": {
-            "event": "信用残データなし"
-          },
-          "evidence": 0,
-          "events": []
-        }
-      },
-      "score_change": 0
-    },
-    {
       "symbol": "4502",
       "name": "武田薬品工業",
       "market": "JP",
@@ -1139,6 +1046,65 @@
         }
       },
       "score_change": 0
+    },
+    {
+      "symbol": "6594",
+      "name": "ニデック",
+      "market": "JP",
+      "score": 0,
+      "tier": "low",
+      "tier_label": "LOW",
+      "price": 0,
+      "prev_close": 6594.0,
+      "change_pct": 0,
+      "signals": {
+        "holdings": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "直近期間に大量保有報告なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "tdnet": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "適時開示なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "volume": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "出来高に特異性なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "short": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "空売り残高0.5%超なし"
+          },
+          "evidence": 0,
+          "events": []
+        },
+        "margin": {
+          "active": false,
+          "score": 0,
+          "detail": {
+            "event": "信用残データなし"
+          },
+          "evidence": 0,
+          "events": []
+        }
+      },
+      "score_change": -40
     },
     {
       "symbol": "7741",
@@ -3154,7 +3120,7 @@
       "tier": "low",
       "tier_label": "LOW",
       "price": 0,
-      "prev_close": 0,
+      "prev_close": 4475.0,
       "change_pct": 0,
       "signals": {
         "holdings": {
