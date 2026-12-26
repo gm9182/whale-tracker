@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:36:17.924529+00:00",
+  "generated_at": "2026-12-26T02:04:00.275038+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -482,10 +482,10 @@
           "active": true,
           "score": 15,
           "detail": {
-            "10%超保有者": "4件の買い"
+            "10%超保有者": "3件の買い"
           },
-          "buy_count": 4,
-          "sell_count": 3,
+          "buy_count": 3,
+          "sell_count": 2,
           "evidence": 55,
           "events": [
             {
@@ -509,17 +509,6 @@
               "price": 8.65,
               "value": 4325,
               "label": "500株 @ $8.65 ($4,325)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-11-23",
-              "filing_date": "2026-11-25",
-              "actor": "BANK OF AMERICA CORP /DE/",
-              "title": "10% Owner",
-              "shares": 12,
-              "price": 10.16,
-              "value": 121,
-              "label": "12株 @ $10.16 ($121)"
             },
             {
               "type": "BUY",
@@ -898,7 +887,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 8,
+          "sell_count": 7,
           "evidence": 40,
           "events": [
             {
@@ -966,17 +955,6 @@
               "price": 349.38,
               "value": 19215900,
               "label": "55,000株 @ $349.38 ($19,215,900)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-24",
-              "filing_date": "2026-11-25",
-              "actor": "Newstead Jennifer",
-              "title": "SVP, GC and Government Affairs",
-              "shares": 2398,
-              "price": 347.56,
-              "value": 833448,
-              "label": "2,398株 @ $347.56 ($833,448)"
             }
           ]
         },
@@ -2004,11 +1982,11 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 1,
-          "evidence": 40,
+          "sell_count": 0,
           "events": []
         },
         "filing13d": {
@@ -3908,7 +3886,7 @@
             "大型売却警戒": "5件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 7,
+          "sell_count": 5,
           "evidence": 40,
           "events": [
             {
@@ -3965,17 +3943,6 @@
               "price": 428.5,
               "value": 2517437,
               "label": "5,875株 @ $428.50 ($2,517,437)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-24",
-              "filing_date": "2026-11-25",
-              "actor": "Taneja Rajat",
-              "title": "PRESIDENT, TECHNOLOGY",
-              "shares": 1712,
-              "price": 409.0,
-              "value": 700208,
-              "label": "1,712株 @ $409.00 ($700,208)"
             }
           ]
         },
@@ -4853,24 +4820,12 @@
           "active": false,
           "score": 0,
           "detail": {
-            "event": "シグナルなし"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 1,
-          "evidence": 40,
-          "events": [
-            {
-              "type": "SELL",
-              "date": "2026-11-23",
-              "filing_date": "2026-11-25",
-              "actor": "Pate R. Hewitt",
-              "title": "Chief Legal Officer",
-              "shares": 4790,
-              "price": 205.71,
-              "value": 985350,
-              "label": "4,790株 @ $205.71 ($985,350)"
-            }
-          ]
+          "sell_count": 0,
+          "events": []
         },
         "filing13d": {
           "active": false,
@@ -5634,7 +5589,7 @@
             "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 6,
+          "sell_count": 4,
           "evidence": 40,
           "events": [
             {
@@ -5658,17 +5613,6 @@
               "price": 131.86,
               "value": 4386718,
               "label": "33,268株 @ $131.86 ($4,386,718)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-23",
-              "filing_date": "2026-11-25",
-              "actor": "Milum Dwayne M",
-              "title": "SVP &amp; Controller",
-              "shares": 5808,
-              "price": 129.26,
-              "value": 750771,
-              "label": "5,808株 @ $129.26 ($750,771)"
             }
           ]
         },
@@ -5723,10 +5667,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "5件の$1M+売却"
+            "大型売却警戒": "4件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 6,
+          "sell_count": 5,
           "evidence": 40,
           "events": [
             {
@@ -5772,17 +5716,6 @@
               "price": 170.91,
               "value": 4272630,
               "label": "25,000株 @ $170.91 ($4,272,630)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-24",
-              "filing_date": "2026-11-25",
-              "actor": "Cornell Brian C",
-              "title": "Executive Officer",
-              "shares": 25000,
-              "price": 175.51,
-              "value": 4387735,
-              "label": "25,000株 @ $175.51 ($4,387,735)"
             }
           ]
         },
@@ -5951,35 +5884,12 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "2件の$1M+売却"
+            "event": "直近期間にシグナルなし"
           },
+          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 3,
-          "evidence": 40,
-          "events": [
-            {
-              "type": "SELL",
-              "date": "2026-11-23",
-              "filing_date": "2026-11-25",
-              "actor": "Campbell Ann Marie",
-              "title": "President &amp; COO",
-              "shares": 12338,
-              "price": 346.7,
-              "value": 4277584,
-              "label": "12,338株 @ $346.70 ($4,277,584)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-11-23",
-              "filing_date": "2026-11-25",
-              "actor": "Roseborough Teresa Wynn",
-              "title": "EVP, Gen. Counsel &amp; Corp. Sec.",
-              "shares": 3000,
-              "price": 346.68,
-              "value": 1040040,
-              "label": "3,000株 @ $346.68 ($1,040,040)"
-            }
-          ]
+          "sell_count": 0,
+          "events": []
         },
         "filing13d": {
           "active": false,
