@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:52:42.429215+00:00",
+  "generated_at": "2026-12-28T12:45:59.652281+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -313,12 +313,23 @@
           "active": true,
           "score": 25,
           "detail": {
-            "クラスターバイ": "14名が直近期間に買付"
+            "クラスターバイ": "13名が直近期間に買付"
           },
           "buy_count": 16,
           "sell_count": 0,
           "evidence": 65,
           "events": [
+            {
+              "type": "BUY",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Yuan Lipen",
+              "title": "VP",
+              "shares": 1000,
+              "price": 64.46,
+              "value": 64459,
+              "label": "1,000株 @ $64.46 ($64,459)"
+            },
             {
               "type": "BUY",
               "date": "2026-12-22",
@@ -417,17 +428,6 @@
               "price": 70.14,
               "value": 3997,
               "label": "57株 @ $70.14 ($3,997)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-12-07",
-              "filing_date": "2026-12-09",
-              "actor": "Wu Shien-Yang",
-              "title": "SVP",
-              "shares": 58,
-              "price": 70.14,
-              "value": 4068,
-              "label": "58株 @ $70.14 ($4,068)"
             }
           ]
         },
