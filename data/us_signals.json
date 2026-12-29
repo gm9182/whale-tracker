@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:36:20.777178+00:00",
+  "generated_at": "2026-12-29T04:12:28.346397+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -135,21 +135,109 @@
       "score": 39,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 127.6,
+      "price": 127.47,
       "prev_close": 145.95,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.44,
       "signals": {
         "insider": {
           "active": true,
           "score": 26,
           "detail": {
             "最大買付": "CEO, Co-Founder: $1,101,074",
-            "10%超保有者": "15件の買い"
+            "10%超保有者": "12件の買い"
           },
-          "buy_count": 15,
-          "sell_count": 4,
+          "buy_count": 12,
+          "sell_count": 6,
           "evidence": 66,
           "events": [
+            {
+              "type": "BUY",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
+              "actor": "Cannon-Brookes Michael",
+              "title": "CEO, Co-Founder",
+              "shares": 95,
+              "price": 129.65,
+              "value": 12316,
+              "label": "95株 @ $129.65 ($12,316)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
+              "actor": "Cannon-Brookes Michael",
+              "title": "CEO, Co-Founder",
+              "shares": 8487,
+              "price": 128.2,
+              "value": 1088026,
+              "label": "8,487株 @ $128.20 ($1,088,026)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
+              "actor": "Cannon-Brookes Michael",
+              "title": "CEO, Co-Founder",
+              "shares": 4818,
+              "price": 128.77,
+              "value": 620416,
+              "label": "4,818株 @ $128.77 ($620,416)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
+              "actor": "Farquhar Scott",
+              "title": "Insider",
+              "shares": 4890,
+              "price": 128.09,
+              "value": 626370,
+              "label": "4,890株 @ $128.09 ($626,370)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Cannon-Brookes Michael",
+              "title": "CEO, Co-Founder",
+              "shares": 1500,
+              "price": 126.63,
+              "value": 189942,
+              "label": "1,500株 @ $126.63 ($189,942)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Cannon-Brookes Michael",
+              "title": "CEO, Co-Founder",
+              "shares": 5157,
+              "price": 125.81,
+              "value": 648788,
+              "label": "5,157株 @ $125.81 ($648,788)"
+            },
+            {
+              "type": "BUY",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Cannon-Brookes Michael",
+              "title": "CEO, Co-Founder",
+              "shares": 6743,
+              "price": 125.04,
+              "value": 843154,
+              "label": "6,743株 @ $125.04 ($843,154)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Farquhar Scott",
+              "title": "Insider",
+              "shares": 5629,
+              "price": 126.89,
+              "value": 714291,
+              "label": "5,629株 @ $126.89 ($714,291)"
+            },
             {
               "type": "BUY",
               "date": "2026-12-22",
@@ -171,94 +259,6 @@
               "price": 128.48,
               "value": 795818,
               "label": "6,194株 @ $128.48 ($795,818)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-12-22",
-              "filing_date": "2026-12-23",
-              "actor": "Cannon-Brookes Michael",
-              "title": "CEO, Co-Founder",
-              "shares": 800,
-              "price": 129.48,
-              "value": 103587,
-              "label": "800株 @ $129.48 ($103,587)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-22",
-              "filing_date": "2026-12-23",
-              "actor": "Farquhar Scott",
-              "title": "Insider",
-              "shares": 7574,
-              "price": 128.71,
-              "value": 974841,
-              "label": "7,574株 @ $128.71 ($974,841)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-22",
-              "actor": "Cannon-Brookes Michael",
-              "title": "CEO, Co-Founder",
-              "shares": 4416,
-              "price": 129.03,
-              "value": 569791,
-              "label": "4,416株 @ $129.03 ($569,791)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-22",
-              "actor": "Cannon-Brookes Michael",
-              "title": "CEO, Co-Founder",
-              "shares": 500,
-              "price": 127.53,
-              "value": 63766,
-              "label": "500株 @ $127.53 ($63,766)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-22",
-              "actor": "Cannon-Brookes Michael",
-              "title": "CEO, Co-Founder",
-              "shares": 8484,
-              "price": 129.78,
-              "value": 1101073,
-              "label": "8,484株 @ $129.78 ($1,101,073)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-22",
-              "actor": "Farquhar Scott",
-              "title": "Insider",
-              "shares": 4138,
-              "price": 129.99,
-              "value": 537893,
-              "label": "4,138株 @ $129.99 ($537,893)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-12-18",
-              "filing_date": "2026-12-21",
-              "actor": "Cannon-Brookes Michael",
-              "title": "CEO, Co-Founder",
-              "shares": 100,
-              "price": 126.28,
-              "value": 12628,
-              "label": "100株 @ $126.28 ($12,628)"
-            },
-            {
-              "type": "BUY",
-              "date": "2026-12-18",
-              "filing_date": "2026-12-21",
-              "actor": "Cannon-Brookes Michael",
-              "title": "CEO, Co-Founder",
-              "shares": 1500,
-              "price": 130.19,
-              "value": 195285,
-              "label": "1,500株 @ $130.19 ($195,285)"
             }
           ]
         },
@@ -305,9 +305,9 @@
       "score": 38,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 343.87,
+      "price": 348.03,
       "prev_close": 353.34,
-      "vol_ratio": 0.37,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": true,
@@ -474,9 +474,9 @@
       "score": 22,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 47.192,
+      "price": 47.23,
       "prev_close": 49.07,
-      "vol_ratio": 0.14,
+      "vol_ratio": 0.4,
       "signals": {
         "insider": {
           "active": true,
@@ -566,9 +566,9 @@
       "score": 15,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 73.91,
+      "price": 73.83,
       "prev_close": 67.92,
-      "vol_ratio": 0.31,
+      "vol_ratio": 0.61,
       "signals": {
         "insider": {
           "active": true,
@@ -681,9 +681,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 140.25,
+      "price": 141.85,
       "prev_close": 150.49,
-      "vol_ratio": 0.27,
+      "vol_ratio": 0.54,
       "signals": {
         "insider": {
           "active": false,
@@ -784,9 +784,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 382.255,
+      "price": 385.83,
       "prev_close": 400.0,
-      "vol_ratio": 0.36,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": false,
@@ -876,9 +876,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 344.56,
+      "price": 343.76,
       "prev_close": 358.54,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.53,
       "signals": {
         "insider": {
           "active": false,
@@ -1001,9 +1001,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 465.45,
+      "price": 463.73,
       "prev_close": 492.85,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.41,
       "signals": {
         "insider": {
           "active": false,
@@ -1059,9 +1059,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 289.785,
+      "price": 290.16,
       "prev_close": 274.96,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.5,
       "signals": {
         "insider": {
           "active": false,
@@ -1117,9 +1117,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 729.015,
+      "price": 729.11,
       "prev_close": 628.96,
-      "vol_ratio": 0.33,
+      "vol_ratio": 0.62,
       "signals": {
         "insider": {
           "active": false,
@@ -1220,9 +1220,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 273.73,
+      "price": 274.04,
       "prev_close": 254.12,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.53,
       "signals": {
         "insider": {
           "active": false,
@@ -1278,9 +1278,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 471.0,
+      "price": 484.13,
       "prev_close": 424.54,
-      "vol_ratio": 0.27,
+      "vol_ratio": 0.6,
       "signals": {
         "insider": {
           "active": false,
@@ -1403,9 +1403,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 398.27,
+      "price": 404.12,
       "prev_close": 312.34,
-      "vol_ratio": 0.17,
+      "vol_ratio": 0.47,
       "signals": {
         "insider": {
           "active": false,
@@ -1572,9 +1572,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 206.1,
+      "price": 206.82,
       "prev_close": 172.17,
-      "vol_ratio": 0.26,
+      "vol_ratio": 0.69,
       "signals": {
         "insider": {
           "active": false,
@@ -1686,19 +1686,19 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 13.17,
+      "price": 13.15,
       "prev_close": 13.37,
-      "vol_ratio": 0.34,
+      "vol_ratio": 0.96,
       "signals": {
         "insider": {
           "active": false,
           "score": 0,
           "detail": {
-            "event": "直近期間にシグナルなし"
+            "event": "シグナルなし"
           },
-          "evidence": 0,
           "buy_count": 0,
-          "sell_count": 0,
+          "sell_count": 1,
+          "evidence": 40,
           "events": []
         },
         "filing13d": {
@@ -1744,9 +1744,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 111.6,
+      "price": 112.08,
       "prev_close": 93.83,
-      "vol_ratio": 0.43,
+      "vol_ratio": 1.02,
       "signals": {
         "insider": {
           "active": false,
@@ -1755,9 +1755,42 @@
             "大型売却警戒": "5件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 12,
+          "sell_count": 18,
           "evidence": 40,
           "events": [
+            {
+              "type": "SELL",
+              "date": "2026-12-22",
+              "filing_date": "2026-12-28",
+              "actor": "Huffman Steve Ladd",
+              "title": "CEO &amp; President",
+              "shares": 4772,
+              "price": 112.42,
+              "value": 536468,
+              "label": "4,772株 @ $112.42 ($536,468)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-22",
+              "filing_date": "2026-12-28",
+              "actor": "Huffman Steve Ladd",
+              "title": "CEO &amp; President",
+              "shares": 4828,
+              "price": 113.2,
+              "value": 546529,
+              "label": "4,828株 @ $113.20 ($546,529)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-22",
+              "filing_date": "2026-12-28",
+              "actor": "Huffman Steve Ladd",
+              "title": "CEO &amp; President",
+              "shares": 5508,
+              "price": 114.29,
+              "value": 629509,
+              "label": "5,508株 @ $114.29 ($629,509)"
+            },
             {
               "type": "SELL",
               "date": "2026-12-17",
@@ -1858,9 +1891,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 4.815,
+      "price": 4.95,
       "prev_close": 5.59,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.57,
       "signals": {
         "insider": {
           "active": false,
@@ -1916,9 +1949,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 17.465,
+      "price": 18.15,
       "prev_close": 17.65,
-      "vol_ratio": 0.25,
+      "vol_ratio": 0.73,
       "signals": {
         "insider": {
           "active": false,
@@ -1974,9 +2007,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 97.81,
+      "price": 98.08,
       "prev_close": 107.04,
-      "vol_ratio": 0.36,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": false,
@@ -2032,9 +2065,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 80.13,
+      "price": 79.92,
       "prev_close": 70.08,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.58,
       "signals": {
         "insider": {
           "active": false,
@@ -2168,20 +2201,53 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 300.32,
+      "price": 302.31,
       "prev_close": 276.29,
-      "vol_ratio": 0.14,
+      "vol_ratio": 0.39,
       "signals": {
         "insider": {
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "2件の$1M+売却"
+            "大型売却警戒": "5件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 42,
+          "sell_count": 45,
           "evidence": 40,
           "events": [
+            {
+              "type": "SELL",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
+              "actor": "Ho Emily",
+              "title": "Chief Accounting Officer",
+              "shares": 4616,
+              "price": 296.2,
+              "value": 1367268,
+              "label": "4,616株 @ $296.20 ($1,367,268)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
+              "actor": "Raghunathan Vivek",
+              "title": "SVP, Engineering",
+              "shares": 5600,
+              "price": 294.08,
+              "value": 1646848,
+              "label": "5,600株 @ $294.08 ($1,646,848)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Beaulier Jonathan Mead",
+              "title": "Chief Revenue Officer",
+              "shares": 16797,
+              "price": 293.03,
+              "value": 4922075,
+              "label": "16,797株 @ $293.03 ($4,922,075)"
+            },
             {
               "type": "SELL",
               "date": "2026-12-22",
@@ -2271,41 +2337,85 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 256.714,
+      "price": 259.28,
       "prev_close": 217.2,
-      "vol_ratio": 0.17,
+      "vol_ratio": 0.44,
       "signals": {
         "insider": {
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "7件の$1M+売却"
+            "大型売却警戒": "2件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 18,
+          "sell_count": 16,
           "evidence": 40,
           "events": [
             {
               "type": "SELL",
-              "date": "2026-12-22",
-              "filing_date": "2026-12-23",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
               "actor": "Kurtz George",
               "title": "PRESIDENT AND CEO",
-              "shares": 4062,
-              "price": 252.89,
-              "value": 1027239,
-              "label": "4,062株 @ $252.89 ($1,027,239)"
+              "shares": 3147,
+              "price": 259.16,
+              "value": 815576,
+              "label": "3,147株 @ $259.16 ($815,576)"
             },
             {
               "type": "SELL",
-              "date": "2026-12-22",
-              "filing_date": "2026-12-23",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
               "actor": "Kurtz George",
               "title": "PRESIDENT AND CEO",
-              "shares": 2557,
-              "price": 253.72,
-              "value": 648762,
-              "label": "2,557株 @ $253.72 ($648,762)"
+              "shares": 2751,
+              "price": 260.03,
+              "value": 715342,
+              "label": "2,751株 @ $260.03 ($715,342)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-24",
+              "filing_date": "2026-12-28",
+              "actor": "Kurtz George",
+              "title": "PRESIDENT AND CEO",
+              "shares": 3157,
+              "price": 260.9,
+              "value": 823661,
+              "label": "3,157株 @ $260.90 ($823,661)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Kurtz George",
+              "title": "PRESIDENT AND CEO",
+              "shares": 4432,
+              "price": 256.11,
+              "value": 1135079,
+              "label": "4,432株 @ $256.11 ($1,135,079)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Kurtz George",
+              "title": "PRESIDENT AND CEO",
+              "shares": 2471,
+              "price": 256.75,
+              "value": 634429,
+              "label": "2,471株 @ $256.75 ($634,429)"
+            },
+            {
+              "type": "SELL",
+              "date": "2026-12-23",
+              "filing_date": "2026-12-28",
+              "actor": "Saha Anurag",
+              "title": "CHIEF ACCOUNTING OFFICER",
+              "shares": 2784,
+              "price": 252.73,
+              "value": 703600,
+              "label": "2,784株 @ $252.73 ($703,600)"
             },
             {
               "type": "SELL",
@@ -2317,83 +2427,6 @@
               "price": 256.41,
               "value": 1554357,
               "label": "6,062株 @ $256.41 ($1,554,357)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-23",
-              "actor": "Sentonas Michael",
-              "title": "PRESIDENT",
-              "shares": 48860,
-              "price": 256.41,
-              "value": 12528192,
-              "label": "48,860株 @ $256.41 ($12,528,192)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-23",
-              "actor": "Kurtz George",
-              "title": "PRESIDENT AND CEO",
-              "shares": 3067,
-              "price": 251.98,
-              "value": 772822,
-              "label": "3,067株 @ $251.98 ($772,822)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-23",
-              "actor": "Kurtz George",
-              "title": "PRESIDENT AND CEO",
-              "shares": 4249,
-              "price": 253.03,
-              "value": 1075124,
-              "label": "4,249株 @ $253.03 ($1,075,124)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-23",
-              "actor": "Kurtz George",
-              "title": "PRESIDENT AND CEO",
-              "shares": 4956,
-              "price": 254.04,
-              "value": 1259022,
-              "label": "4,956株 @ $254.04 ($1,259,022)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-23",
-              "actor": "Kurtz George",
-              "title": "PRESIDENT AND CEO",
-              "shares": 50543,
-              "price": 256.34,
-              "value": 12956192,
-              "label": "50,543株 @ $256.34 ($12,956,192)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-23",
-              "actor": "Kurtz George",
-              "title": "PRESIDENT AND CEO",
-              "shares": 6210,
-              "price": 256.91,
-              "value": 1595411,
-              "label": "6,210株 @ $256.91 ($1,595,411)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-21",
-              "filing_date": "2026-12-23",
-              "actor": "Kurtz George",
-              "title": "PRESIDENT AND CEO",
-              "shares": 2640,
-              "price": 257.82,
-              "value": 680644,
-              "label": "2,640株 @ $257.82 ($680,644)"
             }
           ]
         },
@@ -2440,9 +2473,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 391.04,
+      "price": 393.82,
       "prev_close": 296.79,
-      "vol_ratio": 0.14,
+      "vol_ratio": 0.28,
       "signals": {
         "insider": {
           "active": false,
@@ -2587,9 +2620,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 193.87,
+      "price": 194.53,
       "prev_close": 165.75,
-      "vol_ratio": 0.13,
+      "vol_ratio": 0.31,
       "signals": {
         "insider": {
           "active": false,
@@ -2712,9 +2745,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 278.45,
+      "price": 282.14,
       "prev_close": 320.12,
-      "vol_ratio": 0.14,
+      "vol_ratio": 0.36,
       "signals": {
         "insider": {
           "active": false,
@@ -2826,9 +2859,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 174.43,
+      "price": 175.07,
       "prev_close": 141.78,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.42,
       "signals": {
         "insider": {
           "active": false,
@@ -2886,7 +2919,7 @@
       "tier_label": "LOW",
       "price": 182.44,
       "prev_close": 179.16,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.41,
       "signals": {
         "insider": {
           "active": false,
@@ -3053,9 +3086,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 60.712,
+      "price": 60.86,
       "prev_close": 66.63,
-      "vol_ratio": 0.32,
+      "vol_ratio": 0.69,
       "signals": {
         "insider": {
           "active": false,
@@ -3111,9 +3144,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 15.955,
+      "price": 15.99,
       "prev_close": 17.85,
-      "vol_ratio": 0.33,
+      "vol_ratio": 0.78,
       "signals": {
         "insider": {
           "active": false,
@@ -3169,9 +3202,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 26.625,
+      "price": 26.73,
       "prev_close": 23.76,
-      "vol_ratio": 0.36,
+      "vol_ratio": 0.64,
       "signals": {
         "insider": {
           "active": false,
@@ -3227,9 +3260,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 183.96,
+      "price": 187.12,
       "prev_close": 171.55,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.44,
       "signals": {
         "insider": {
           "active": false,
@@ -3285,9 +3318,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 57.025,
+      "price": 58.44,
       "prev_close": 57.4,
-      "vol_ratio": 0.33,
+      "vol_ratio": 0.77,
       "signals": {
         "insider": {
           "active": false,
@@ -3343,9 +3376,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 739.571,
+      "price": 746.26,
       "prev_close": 646.95,
-      "vol_ratio": 0.39,
+      "vol_ratio": 0.64,
       "signals": {
         "insider": {
           "active": false,
@@ -3435,9 +3468,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 162.177,
+      "price": 164.41,
       "prev_close": 179.27,
-      "vol_ratio": 0.12,
+      "vol_ratio": 0.41,
       "signals": {
         "insider": {
           "active": false,
@@ -3527,9 +3560,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 1381.59,
+      "price": 1402.11,
       "prev_close": 1325.82,
-      "vol_ratio": 0.51,
+      "vol_ratio": 0.94,
       "signals": {
         "insider": {
           "active": false,
@@ -3585,9 +3618,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 64.78,
+      "price": 64.6,
       "prev_close": 60.93,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.66,
       "signals": {
         "insider": {
           "active": false,
@@ -3643,9 +3676,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 135.48,
+      "price": 135.3,
       "prev_close": 127.24,
-      "vol_ratio": 0.19,
+      "vol_ratio": 0.61,
       "signals": {
         "insider": {
           "active": false,
@@ -3701,9 +3734,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 311.27,
+      "price": 311.42,
       "prev_close": 322.96,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.48,
       "signals": {
         "insider": {
           "active": false,
@@ -3759,9 +3792,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 816.09,
+      "price": 817.37,
       "prev_close": 812.87,
-      "vol_ratio": 0.16,
+      "vol_ratio": 0.47,
       "signals": {
         "insider": {
           "active": false,
@@ -3817,9 +3850,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 167.625,
+      "price": 167.95,
       "prev_close": 170.88,
-      "vol_ratio": 0.13,
+      "vol_ratio": 0.52,
       "signals": {
         "insider": {
           "active": false,
@@ -3875,9 +3908,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 448.043,
+      "price": 447.08,
       "prev_close": 429.56,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.51,
       "signals": {
         "insider": {
           "active": false,
@@ -3989,9 +4022,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 684.425,
+      "price": 682.01,
       "prev_close": 666.96,
-      "vol_ratio": 0.17,
+      "vol_ratio": 0.49,
       "signals": {
         "insider": {
           "active": false,
@@ -4047,9 +4080,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 56.88,
+      "price": 56.81,
       "prev_close": 59.14,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.54,
       "signals": {
         "insider": {
           "active": false,
@@ -4163,9 +4196,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 160.8,
+      "price": 161.74,
       "prev_close": 167.24,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.67,
       "signals": {
         "insider": {
           "active": false,
@@ -4221,9 +4254,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 586.555,
+      "price": 586.31,
       "prev_close": 561.74,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.63,
       "signals": {
         "insider": {
           "active": false,
@@ -4279,9 +4312,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 639.065,
+      "price": 639.28,
       "prev_close": 654.24,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.54,
       "signals": {
         "insider": {
           "active": false,
@@ -4360,9 +4393,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 235.93,
+      "price": 234.9,
       "prev_close": 228.48,
-      "vol_ratio": 0.09,
+      "vol_ratio": 0.46,
       "signals": {
         "insider": {
           "active": false,
@@ -4418,9 +4451,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 360.21,
+      "price": 359.23,
       "prev_close": 323.94,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.66,
       "signals": {
         "insider": {
           "active": false,
@@ -4488,9 +4521,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 12.525,
+      "price": 12.55,
       "prev_close": 12.33,
-      "vol_ratio": 0.3,
+      "vol_ratio": 0.69,
       "signals": {
         "insider": {
           "active": false,
@@ -4546,9 +4579,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 90.72,
+      "price": 90.83,
       "prev_close": 85.2,
-      "vol_ratio": 0.1,
+      "vol_ratio": 0.36,
       "signals": {
         "insider": {
           "active": false,
@@ -4638,9 +4671,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 12.455,
+      "price": 12.71,
       "prev_close": 12.18,
-      "vol_ratio": 0.42,
+      "vol_ratio": 0.81,
       "signals": {
         "insider": {
           "active": false,
@@ -4696,9 +4729,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 2.715,
+      "price": 2.86,
       "prev_close": 2.6,
-      "vol_ratio": 0.46,
+      "vol_ratio": 1.04,
       "signals": {
         "insider": {
           "active": false,
@@ -4754,9 +4787,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 161.065,
+      "price": 161.4,
       "prev_close": 160.18,
-      "vol_ratio": 0.21,
+      "vol_ratio": 0.73,
       "signals": {
         "insider": {
           "active": false,
@@ -4812,9 +4845,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 212.32,
+      "price": 213.21,
       "prev_close": 212.45,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.76,
       "signals": {
         "insider": {
           "active": false,
@@ -4870,9 +4903,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 52.93,
+      "price": 53.06,
       "prev_close": 54.17,
-      "vol_ratio": 0.22,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": false,
@@ -4928,9 +4961,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 43.43,
+      "price": 43.41,
       "prev_close": 42.84,
-      "vol_ratio": 0.17,
+      "vol_ratio": 0.52,
       "signals": {
         "insider": {
           "active": false,
@@ -4986,9 +5019,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 47.412,
+      "price": 47.4,
       "prev_close": 49.62,
-      "vol_ratio": 0.18,
+      "vol_ratio": 0.65,
       "signals": {
         "insider": {
           "active": false,
@@ -5114,9 +5147,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 260.035,
+      "price": 259.13,
       "prev_close": 275.51,
-      "vol_ratio": 0.14,
+      "vol_ratio": 0.5,
       "signals": {
         "insider": {
           "active": false,
@@ -5172,9 +5205,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 26.725,
+      "price": 26.72,
       "prev_close": 28.52,
-      "vol_ratio": 0.21,
+      "vol_ratio": 0.54,
       "signals": {
         "insider": {
           "active": false,
@@ -5230,9 +5263,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 138.31,
+      "price": 138.22,
       "prev_close": 141.32,
-      "vol_ratio": 0.13,
+      "vol_ratio": 0.45,
       "signals": {
         "insider": {
           "active": false,
@@ -5288,9 +5321,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 1350.535,
+      "price": 1346.24,
       "prev_close": 1392.38,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.47,
       "signals": {
         "insider": {
           "active": false,
@@ -5346,9 +5379,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 354.42,
+      "price": 355.21,
       "prev_close": 351.41,
-      "vol_ratio": 0.25,
+      "vol_ratio": 0.66,
       "signals": {
         "insider": {
           "active": false,
@@ -5404,9 +5437,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 80.17,
+      "price": 79.99,
       "prev_close": 82.61,
-      "vol_ratio": 0.2,
+      "vol_ratio": 0.61,
       "signals": {
         "insider": {
           "active": false,
@@ -5520,9 +5553,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 293.98,
+      "price": 293.21,
       "prev_close": 291.88,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.61,
       "signals": {
         "insider": {
           "active": false,
@@ -5578,9 +5611,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 124.43,
+      "price": 124.33,
       "prev_close": 133.13,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.76,
       "signals": {
         "insider": {
           "active": false,
@@ -5659,9 +5692,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 161.64,
+      "price": 162.17,
       "prev_close": 171.97,
-      "vol_ratio": 0.44,
+      "vol_ratio": 1.0,
       "signals": {
         "insider": {
           "active": false,
@@ -5762,9 +5795,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 1055.19,
+      "price": 1053.08,
       "prev_close": 1097.81,
-      "vol_ratio": 0.14,
+      "vol_ratio": 0.52,
       "signals": {
         "insider": {
           "active": false,
@@ -5876,9 +5909,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 331.33,
+      "price": 331.55,
       "prev_close": 362.15,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.52,
       "signals": {
         "insider": {
           "active": false,
@@ -5934,9 +5967,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 219.32,
+      "price": 219.73,
       "prev_close": 236.46,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.55,
       "signals": {
         "insider": {
           "active": false,
@@ -5992,9 +6025,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 33.395,
+      "price": 33.69,
       "prev_close": 37.32,
-      "vol_ratio": 0.31,
+      "vol_ratio": 0.76,
       "signals": {
         "insider": {
           "active": false,
@@ -6050,9 +6083,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 98.055,
+      "price": 99.08,
       "prev_close": 108.01,
-      "vol_ratio": 0.29,
+      "vol_ratio": 0.74,
       "signals": {
         "insider": {
           "active": false,
@@ -6108,9 +6141,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 107.785,
+      "price": 107.89,
       "prev_close": 108.8,
-      "vol_ratio": 0.16,
+      "vol_ratio": 0.52,
       "signals": {
         "insider": {
           "active": false,
@@ -6166,9 +6199,9 @@
       "score": 0,
       "tier": "low",
       "tier_label": "LOW",
-      "price": 289.332,
+      "price": 287.81,
       "prev_close": 282.62,
-      "vol_ratio": 0.15,
+      "vol_ratio": 0.54,
       "signals": {
         "insider": {
           "active": false,
