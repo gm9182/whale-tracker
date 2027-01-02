@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:38:00.741251+00:00",
+  "generated_at": "2027-01-02T02:28:33.224581+00:00",
   "market": "US",
   "total": 77,
   "tickers": [
@@ -1081,7 +1081,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 2,
+          "sell_count": 1,
           "evidence": 40,
           "events": []
         },
@@ -3808,7 +3808,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 4,
+          "sell_count": 3,
           "evidence": 40,
           "events": []
         },
@@ -4037,10 +4037,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "5件の$1M+売却"
+            "大型売却警戒": "4件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 5,
+          "sell_count": 4,
           "evidence": 40,
           "events": [
             {
@@ -4086,17 +4086,6 @@
               "price": 426.87,
               "value": 1780901,
               "label": "4,172株 @ $426.87 ($1,780,901)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-01",
-              "filing_date": "2026-12-02",
-              "actor": "MCINERNEY RYAN",
-              "title": "Chief Executive Officer",
-              "shares": 5875,
-              "price": 428.5,
-              "value": 2517437,
-              "label": "5,875株 @ $428.50 ($2,517,437)"
             }
           ]
         },
@@ -4212,7 +4201,7 @@
             "event": "シグナルなし"
           },
           "buy_count": 0,
-          "sell_count": 4,
+          "sell_count": 3,
           "evidence": 40,
           "events": []
         },
@@ -5776,10 +5765,10 @@
           "active": false,
           "score": 0,
           "detail": {
-            "大型売却警戒": "4件の$1M+売却"
+            "大型売却警戒": "3件の$1M+売却"
           },
           "buy_count": 0,
-          "sell_count": 5,
+          "sell_count": 4,
           "evidence": 40,
           "events": [
             {
@@ -5814,17 +5803,6 @@
               "price": 175.94,
               "value": 1319573,
               "label": "7,500株 @ $175.94 ($1,319,573)"
-            },
-            {
-              "type": "SELL",
-              "date": "2026-12-01",
-              "filing_date": "2026-12-02",
-              "actor": "Cornell Brian C",
-              "title": "Executive Officer",
-              "shares": 25000,
-              "price": 170.91,
-              "value": 4272630,
-              "label": "25,000株 @ $170.91 ($4,272,630)"
             }
           ]
         },
